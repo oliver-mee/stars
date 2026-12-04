@@ -1,49 +1,19 @@
 # Privacy & Security
 
-45 starred repos.
+15 starred repos.
 
-- [0x676e67/wreq](https://github.com/0x676e67/wreq) (★1140 · Rust) — An ergonomic, privacy-aware Rust HTTP Client
 - [1Password/agent-hooks](https://github.com/1Password/agent-hooks) (★82 · Shell) — Our collection of hooks built for AI agents
-- [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) (★11525 · Python) — Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pint
-- [AndorinaAI/Andorina-WhatsApp-Agent-for-Hermes](https://github.com/AndorinaAI/Andorina-WhatsApp-Agent-for-Hermes) (★70 · Python) — Turn Hermes into an autonomous WhatsApp manager. Take full control of your messaging. Forget typing: schedule messages, send voice notes, share PC files, and se
-- [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) (★26520 · Rust) — ⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.
-- [HexRaysSA/ida-mcp](https://github.com/HexRaysSA/ida-mcp) (★1728 · Python) — Official Hex-Rays IDA MCP Server.
-- [Manavarya09/design-extract](https://github.com/Manavarya09/design-extract) (★5270 · HTML) — Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-plat
-- [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) (★102080 · Java) — Ghidra is a software reverse engineering (SRE) framework
-- [Piebald-AI/claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts) (★13278 · JavaScript) — All parts of Claude Code's system prompt, 27 builtin tool descriptions, sub agent prompts (Plan/Explore/Task), utility prompts (CLAUDE.md, compact,  statusline,
-- [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool) (★82352 · Python) — ALL IN ONE Hacking Tool For Hackers
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) (★316126 · JavaScript) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor
-- [agentic-community/mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry) (★1083 · Python) — Enterprise-ready MCP Gateway & Registry that centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and unified access for b
-- [ai-for-developers/awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools) (★2337) — A curated list of AI-powered coding tools
 - [apple/password-manager-resources](https://github.com/apple/password-manager-resources) (★5053 · JavaScript) — A place for creators and users of password managers to collaborate on resources to make password management better.
 - [authelia/authelia](https://github.com/authelia/authelia) (★29828 · Go) — The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptography Ready.
-- [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory) (★4831 · Python) — AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN
-- [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) (★6428 · Java) — Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations
 - [bitwarden/agent-access](https://github.com/bitwarden/agent-access) (★754 · Rust) — Agent Access is an open protocol, CLI tool, and SDK to provide agents with credentials without exposing their entire vault
 - [bitwarden/clients](https://github.com/bitwarden/clients) (★14375 · TypeScript) — Bitwarden client apps (web, browser extension, desktop, and cli).
 - [botiverse/agent-vault](https://github.com/botiverse/agent-vault) (★441 · TypeScript) — Keep your secrets hidden from AI agents.
 - [coipond/coi](https://github.com/coipond/coi) (★804 · Go) — Give each AI agent its own isolated machine with root, Docker, and systemd. Active defense detects and stops threats automatically.
-- [dinoBOLT/Gemini-Watermark-Remover](https://github.com/dinoBOLT/Gemini-Watermark-Remover) (★366 · JavaScript) — An AI powered extension to get rid of the Gemini watermark
-- [ecano08/deployops-ai](https://github.com/ecano08/deployops-ai) (★2 · PHP) — AI-powered FDE platform for customer deployments, RAG, secure integrations, human-in-the-loop workflows, evaluations, and observability.
-- [every-app/open-seo](https://github.com/every-app/open-seo) (★29590 · TypeScript) — Open source alternative to Semrush and Ahrefs
-- [f/prompts.chat](https://github.com/f/prompts.chat) (★179229 · MDX) — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete pr
-- [gcampton/Agent-Pixels](https://github.com/gcampton/Agent-Pixels) (★154 · TypeScript) — Agent-Pixels is a paperclip plugin implementation of 'Pixel-Agents' the VSCode extension by Pablo De Lucca (7k Stars). The plugin features new "Security Cameras
-- [glifocat/nanoclaw-docs](https://github.com/glifocat/nanoclaw-docs) (★3 · MDX) — Documentation for NanoClaw — a lightweight, secure AI assistant that runs Claude agents in isolated containers with multi-messenger support
-- [imputnet/helium](https://github.com/imputnet/helium) (★23340 · C++) — Private, fast, and honest web browser
-- [inbusiness23/fde-skill](https://github.com/inbusiness23/fde-skill) (★2) — Privacy-safe forward-deployed engineering skills for Claude Code, Codex, and AGENTS.md-compatible agents
+- [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) (★72088 · Rust) — Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
 - [jorgenclaw/ai-privacy-hardening-guide](https://github.com/jorgenclaw/ai-privacy-hardening-guide) (★6) — Comprehensive guide to AI-assisted privacy hardening - OSINT audits, data broker removal, de-Googling, and ongoing maintenance
-- [knowledgetrailsai/OASIS](https://github.com/knowledgetrailsai/OASIS) (★3) — No upstream description.
-- [morluto/rea](https://github.com/morluto/rea) (★488868 · TypeScript) — Reverse engineer anything with agents, from app behavior down to native binaries.
-- [mvanhorn/agentcookie](https://github.com/mvanhorn/agentcookie) (★890 · Go) — Your agent runs on a Mac that isn't your daily driver. agentcookie keeps its sessions in sync with the Mac you actually browse on, continuously, encrypted over
-- [mytechnotalent/Reverse-Engineering](https://github.com/mytechnotalent/Reverse-Engineering) (★15310 · Assembly) — A FREE comprehensive reverse engineering tutorial covering x86, x64, 32-bit/64-bit ARM, 8-bit AVR and 32-bit RISC-V architectures.
-- [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw) (★31215 · TypeScript) — A lightweight alternative to OpenClaw that runs in containers for security. Connects to WhatsApp, Telegram, Slack, Discord, Gmail and other messaging apps,, has
-- [onecli/onecli](https://github.com/onecli/onecli) (★3668 · TypeScript) — Open-source sandboxed agent harness for teams. Giving every employee a secured personal agent.
 - [prompt-security/clawsec](https://github.com/prompt-security/clawsec) (★1139 · JavaScript) — A complete security skill suite for OpenClaw, Hermes, PicoClaw and NanoClaw agents (and variants). Protect your SOUL.md (etc') with drift detection, live securi
 - [searxng/searxng](https://github.com/searxng/searxng) (★40168 · Python) — SearXNG is a free internet metasearch engine which aggregates results from various search services and databases. Users are neither tracked nor profiled.
 - [shurlinet/shurli](https://github.com/shurlinet/shurli) (★8 · Go) — Sovereign P2P networking tool. Post-quantum encrypted connections, identity, file transfer, and relay infrastructure. No cloud, no accounts, no trust assumption
-- [soxoj/maigret](https://github.com/soxoj/maigret) (★41565 · Python) — 🕵️‍♂️ Collect a dossier on a person by username from 3000+ sites
 - [tailscale/tailscale](https://github.com/tailscale/tailscale) (★40228 · Go) — The easiest, most secure way to use WireGuard and 2FA.
 - [teamhanko/hanko](https://github.com/teamhanko/hanko) (★9086 · Go) — Modern authentication, on your terms. Open source alternative to Auth0, Clerk, WorkOS, Stytch.
-- [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) (★43025 · Rust) — OpenHuman is an open source agent harness with local-first memory, agent orchestration, and workflows
-- [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) (★82262 · TypeScript) — There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privac
-- [twpayne/chezmoi](https://github.com/twpayne/chezmoi) (★22447 · Go) — Manage your dotfiles across multiple diverse machines, securely.
+- [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool) (★82352 · Python) — ALL IN ONE Hacking Tool For Hackers

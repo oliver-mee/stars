@@ -1,64 +1,31 @@
 # Writing & Content
 
-60 starred repos.
+27 starred repos.
 
-- [2anki/2anki.net](https://github.com/2anki/2anki.net) (★327 · TypeScript) — Server to create Anki flashcards faster, easier and better today ⭐️
-- [AgriciDaniel/claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) (★16934 · Python) — Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Ma
-- [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) (★34573 · Python) — Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsin
-- [AnthonyDavidAdams/zero-employee-company-book](https://github.com/AnthonyDavidAdams/zero-employee-company-book) (★765) — Headcount Zero: How to Build an AI-Run Company with Paperclip
-- [DanielHashmi/Q4_learning](https://github.com/DanielHashmi/Q4_learning) (★24 · Python) — This repository serves as the comprehensive workspace for Quarter 4-5 academic endeavors, encompassing assignments, technical documentation, experimental implem
-- [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) (★20754 · Python) — Generate audiobooks from e-books, voice cloning & 1158+ languages!
-- [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) (★403174 · Python) — :books: Freely available programming books
-- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) (★156809 · Python) — Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini
-- [HemachandranD/notionwiki](https://github.com/HemachandranD/notionwiki) (★4 · Python) — Notion Workspace Memory for your AI Assistant, Inspired from LLM Wiki
-- [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) (★11902 · Python) — Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.
-- [JanGiese/notion_todo](https://github.com/JanGiese/notion_todo) (★25 · Python) — ToDo Integration for Notion and HomeAssistant
-- [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) (★28355 · Shell) — Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn r
-- [Piebald-AI/claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts) (★13278 · JavaScript) — All parts of Claude Code's system prompt, 27 builtin tool descriptions, sub agent prompts (Plan/Explore/Task), utility prompts (CLAUDE.md, compact,  statusline,
-- [a-bonus/google-docs-mcp](https://github.com/a-bonus/google-docs-mcp) (★694 · TypeScript) — The Ultimate Google Docs, Sheets, Drive, Gmail, & Google Calendar MCP Server. This MCP (primarily for use in Claude Desktop) gains full access to your google su
-- [addisonjames/timing-notion-sync](https://github.com/addisonjames/timing-notion-sync) (★2 · Python) — macOS tool to sync Timing.app data to Notion every 15 minutes
-- [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) (★55640 · Jupyter Notebook) — A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.
-- [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory) (★4831 · Python) — AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN
 - [benjaminezequiel/keep-the-rhythm](https://github.com/benjaminezequiel/keep-the-rhythm) (★114 · TypeScript) — An Obsidian plugin to visualize how much you write with a heatmap.
 - [bgarciamoura/obsidian-notion-bases-plugin](https://github.com/bgarciamoura/obsidian-notion-bases-plugin) (★159 · TypeScript) — Turn any folder into a Notion-style database — 7 views, 17 column types, formulas, relations, rollups, and subtasks. All stored in plain Markdown frontmatter.
+- [blacksmithgu/datacore](https://github.com/blacksmithgu/datacore) (★2254 · TypeScript) — Work-in-progress successor to Dataview with a focus on UX and speed.
 - [blacksmithgu/obsidian-dataview](https://github.com/blacksmithgu/obsidian-dataview) (★9473 · TypeScript) — A data index and query language over Markdown files, for https://obsidian.md/.
-- [blader/humanizer](https://github.com/blader/humanizer) (★76831 · Python) — Agent skill that removes signs of AI-generated writing from text
+- [calibrain/shelfmark](https://github.com/calibrain/shelfmark) (★4229 · Python) — No upstream description.
+- [chhoumann/quickadd](https://github.com/chhoumann/quickadd) (★2413 · TypeScript) — QuickAdd for Obsidian
 - [codexu/note-gen](https://github.com/codexu/note-gen) (★13093 · TypeScript) — Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.
-- [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) (★6523 · JavaScript) — Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.
-- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) (★122415 · Python) — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation i
-- [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) (★36216 · Python) — Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock
-- [enescingoz/awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) (★26681) — 280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RA
-- [eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) (★5557 · Python) — Persistent memory for Claude Code and 6 other CLI agents, stored as plain markdown in your Obsidian vault. Stop re-explaining your projects, decisions and peopl
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) (★216512 · TypeScript) — The context API to search, scrape, and interact with the web at scale. 🔥
-- [glifocat/nanoclaw-docs](https://github.com/glifocat/nanoclaw-docs) (★3 · MDX) — Documentation for NanoClaw — a lightweight, secure AI assistant that runs Claude agents in isolated containers with multi-messenger support
 - [gouwsxander/slop-detector](https://github.com/gouwsxander/slop-detector) (★62 · Python) — End-to-end implementation of an AI writing detector
 - [hasanyilmaz/operon](https://github.com/hasanyilmaz/operon) (★324 · TypeScript) — Task management system for humans and agents in Obsidian.
-- [hcengineering/platform](https://github.com/hcengineering/platform) (★28259 · TypeScript) — Huly — All-in-One Project Management Platform (alternative to Linear, Jira, Slack, Notion, Motion)
-- [howardpen9/hermes-gbrain-bridge](https://github.com/howardpen9/hermes-gbrain-bridge) (★70 · TypeScript) — Convert Hermes / OpenClaw agent memory (JSONL sessions, MEMORY.md) to markdown for gBrain ingest
-- [indranilbanerjee/digital-marketing-pro](https://github.com/indranilbanerjee/digital-marketing-pro) (★1001 · Python) — An open-source AI based digital marketing operating system for strategy, SEO, AEO/GEO, paid media, content, CRM, and analytics - grounded in brand context, huma
 - [janeczku/calibre-web](https://github.com/janeczku/calibre-web) (★18650 · Fluent) — :books: Web app for browsing, reading and downloading eBooks stored in a Calibre database
 - [jgm/pandoc](https://github.com/jgm/pandoc) (★47197 · Haskell) — Universal markup converter
-- [k1p1l0/claude-telegram-supercharged](https://github.com/k1p1l0/claude-telegram-supercharged) (★148 · TypeScript) — Supercharged Claude Code Official Telegram plugin — threading, voice messages 2 ways, stickers, GIFs, reactions, MarkdownV2 & more. Drop-in replacement.
 - [koreader/koreader](https://github.com/koreader/koreader) (★31559 · Lua) — An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices
-- [larksuite/cli](https://github.com/larksuite/cli) (★18301 · Go) — The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base,
+- [Leseratte10/acsm-calibre-plugin](https://github.com/Leseratte10/acsm-calibre-plugin) (★1407 · Python) — Calibre plugin for ACSM->EPUB and ACSM->PDF conversion.
+- [liamcain/obsidian-calendar-plugin](https://github.com/liamcain/obsidian-calendar-plugin) (★2301 · TypeScript) — Simple calendar widget for Obsidian.
+- [liamcain/obsidian-periodic-notes](https://github.com/liamcain/obsidian-periodic-notes) (★1373 · TypeScript) — Create/manage your daily, weekly, and monthly notes in Obsidian
+- [logancyang/obsidian-copilot](https://github.com/logancyang/obsidian-copilot) (★8074 · TypeScript) — THE Copilot in Obsidian
 - [macro-inc/macro](https://github.com/macro-inc/macro) (★6766 · Rust) — Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.
-- [makenotion/notion-cookbook](https://github.com/makenotion/notion-cookbook) (★242 · TypeScript) — Hub for getting started with Notion, including documentation, customizable scripts, and quick-start guides.
-- [makenotion/notion-mcp-server](https://github.com/makenotion/notion-mcp-server) (★4737 · TypeScript) — Official Notion MCP Server
-- [makenotion/workers-template](https://github.com/makenotion/workers-template) (★440 · TypeScript) — Template for new Workers
 - [marcus-crane/october](https://github.com/marcus-crane/october) (★243 · Go) — A simple GUI for retrieving Kobo highlights and syncing them with Readwise
 - [microsoft/markitdown](https://github.com/microsoft/markitdown) (★199715 · Python) — Python tool for converting files and office documents to Markdown.
-- [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) (★56167 · Shell) — Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats including Markdown, Bases, JSON Canvas.
-- [openclaw/notcrawl](https://github.com/openclaw/notcrawl) (★139 · Go) — Local-first Notion crawler into SQLite and normalized Markdown
+- [obsidian-tasks-group/obsidian-tasks](https://github.com/obsidian-tasks-group/obsidian-tasks) (★4134 · TypeScript) — Task management for the Obsidian knowledge base.
 - [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) (★13996 · Python) — Removes 20+ patterns of AI slop from any piece of writing.
-- [readwiseio/readwise-skills](https://github.com/readwiseio/readwise-skills) (★333 · Python) — Agent skills for your Readwise and Reader data, powered by the Readwise MCP server/CLI.  Triage your inbox, quiz yourself on what you've read, build a personali
-- [renezander030/agentic-task-system](https://github.com/renezander030/agentic-task-system) (★19 · JavaScript) — CLI + MCP for agent context: a task layer over TickTick, Notion, GitHub, Obsidian & more (RRF retrieval, provenance, reviewed writes, undo) plus a knowledge-gra
-- [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) (★6394 · Python) — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and bu
-- [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) (★3627 · Python) — Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool
-- [tobi/qmd](https://github.com/tobi/qmd) (★31832 · TypeScript) — mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local
+- [RAIT-09/obsidian-agent-client](https://github.com/RAIT-09/obsidian-agent-client) (★2494 · TypeScript) — Bring AI agents into Obsidian via Agent Client Protocol (ACP), such as Claude Code, Codex and Gemini CLI.
+- [SilentVoid13/Templater](https://github.com/SilentVoid13/Templater) (★5434 · TypeScript) — A template plugin for obsidian
+- [steipete/summarize](https://github.com/steipete/summarize) (★6898 · TypeScript) — Point at any URL/YouTube/Podcast or file. Get the gist. CLI and Chrome Extension.
 - [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) (★82262 · TypeScript) — There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privac
-- [toeverything/blocksuite](https://github.com/toeverything/blocksuite) (★6116 · TypeScript) — 🧩 Content editing tech stack for the web - BlockSuite is a toolkit for building editors and collaborative applications.
-- [vercel-labs/lat.md](https://github.com/vercel-labs/lat.md) (★2105 · TypeScript) — Agent Lattice: a knowledge graph for your codebase, written in markdown.
-- [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) (★37442 · Swift) — Free and open-source macOS menu bar toolkit.
-- [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) (★145014) — FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qode
-- [xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer](https://github.com/xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer) (★5758) — FDE（前沿部署工程师）从零入门指南（基于范冰《增长黑客》原书框架）
+- [typst/typst](https://github.com/typst/typst) (★57708 · Rust) — A markup-based typesetting system that is powerful and easy to learn.
 - [xrsl/nabcv](https://github.com/xrsl/nabcv) (★5 · Typst) — A TOML-driven Typst CV template for a not-a-boring-cv
