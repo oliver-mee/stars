@@ -1,0 +1,86 @@
+# Mobile & Desktop
+
+82 starred repos.
+
+- [68hctmzzjf-svg/TVPort](https://github.com/68hctmzzjf-svg/TVPort) (★490) — Play your own Nintendo Switch games on an Apple TV 4K: a fork of nxnative with a tvOS build and TVPort, a Mac app that builds a game you own into an Apple TV ap
+- [AndorinaAI/Andorina-WhatsApp-Agent-for-Hermes](https://github.com/AndorinaAI/Andorina-WhatsApp-Agent-for-Hermes) (★70 · Python) — Turn Hermes into an autonomous WhatsApp manager. Take full control of your messaging. Forget typing: schedule messages, send voice notes, share PC files, and se
+- [BareMetalVI/BareMetalVI](https://github.com/BareMetalVI/BareMetalVI) (★108 · Rust) — Code frozen: development continues on a stable base. Please report bugs and attach logs in Issues; pull requests are closed. A console title running natively on
+- [DrewThomasson/ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) (★20754 · Python) — Generate audiobooks from e-books, voice cloning & 1158+ languages!
+- [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) (★17237 · Swift) — No upstream description.
+- [Li-Evan/BloomTutor](https://github.com/Li-Evan/BloomTutor) (★347 · Python) — Hire a private AI tutor for anything — it reads how you actually learn and teaches the next lesson just for you. Bloom's 2-Sigma research as a Claude Code skill
+- [Manavarya09/design-extract](https://github.com/Manavarya09/design-extract) (★5270 · HTML) — Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-plat
+- [Rich627/whatsapp-claude-plugin](https://github.com/Rich627/whatsapp-claude-plugin) (★132 · TypeScript) — Claude Code WhatsApp channel plugin — run AI directly from WhatsApp, voice transcription, remote tool approval, access control. No API keys, no Docker, just a l
+- [Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server](https://github.com/Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server) (★407 · Python) — Kindly Web Search MCP Server: Web search + robust content retrieval for AI coding tools (Claude Code, Codex, Cursor, GitHub Copilot, Gemini, etc.) and AI agents
+- [StonkGuy/steamac](https://github.com/StonkGuy/steamac) (★54 · C++) — Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound
+- [VictorKildahl/cra](https://github.com/VictorKildahl/cra) (★654 · Swift) — The open-source Arc replacement for macOS, and Arc Search's on iPhone (App Store). Spaces, pinned tabs, split view, Little Windows and Arc's shortcuts on Chromi
+- [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) (★24494 · Python) — The only downloader you need. 下载器的集大成者。
+- [Z4nzu/hackingtool](https://github.com/Z4nzu/hackingtool) (★82352 · Python) — ALL IN ONE Hacking Tool For Hackers
+- [ZigaoWang/zigzag](https://github.com/ZigaoWang/zigzag) (★405 · Swift) — Feels great. Weighs nothing. The lightweight browser for Mac.
+- [a-bonus/google-docs-mcp](https://github.com/a-bonus/google-docs-mcp) (★694 · TypeScript) — The Ultimate Google Docs, Sheets, Drive, Gmail, & Google Calendar MCP Server. This MCP (primarily for use in Claude Desktop) gains full access to your google su
+- [addisonjames/timing-notion-sync](https://github.com/addisonjames/timing-notion-sync) (★2 · Python) — macOS tool to sync Timing.app data to Notion every 15 minutes
+- [anomalyco/clip](https://github.com/anomalyco/clip) (★24 · Rust) — Clip: double-tap ⌃ to record your screen, trim, crop and paste. A Rune app for macOS.
+- [anomalyco/hex](https://github.com/anomalyco/hex) (★9567 · Rust) — Local voice dictation for mac, windows and linux
+- [anomalyco/isocast](https://github.com/anomalyco/isocast) (★224 · Rust) — Free, open-source OBS alternative for Mac: scenes and sources, every source recorded as its own file (ISO), about half OBS's CPU, CLI and MCP control. Rust, App
+- [apple/container](https://github.com/apple/container) (★52232 · Swift) — A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.
+- [ardia-browser/ardia](https://github.com/ardia-browser/ardia) (★3637 · Rust) — Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
+- [beeper/beepy](https://github.com/beeper/beepy) (★655 · Shell) — Beepy
+- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) (★92116 · TypeScript) — Never stop coding. Free MIT AI gateway: one endpoint, 352 providers (150+ free), 1200+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Clau
+- [cjpais/Handy](https://github.com/cjpais/Handy) (★41351 · Rust) — A free, open source, and extensible speech-to-text application that works completely offline.
+- [codexu/note-gen](https://github.com/codexu/note-gen) (★13093 · TypeScript) — Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.
+- [coredevices/mobileapp](https://github.com/coredevices/mobileapp) (★967 · Kotlin) — No upstream description.
+- [crynta/terax-ai](https://github.com/crynta/terax-ai) (★9503 · TypeScript) — Lightweight (7MB) Terminal-first AI-native dev workspace
+- [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) (★23344 · TypeScript) — A MCP for Claude Desktop / Claude Code / Windsurf / Cursor to build n8n workflows for you
+- [czottmann/obsidian-actions-uri](https://github.com/czottmann/obsidian-actions-uri) (★208 · TypeScript) — A plugin for Obsidian (https://obsidian.md) that adds additional `x-callback-url` endpoints to the app for common actions — it's a clean, super-charged addition
+- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) (★122415 · Python) — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation i
+- [deer-flow/llm-space](https://github.com/deer-flow/llm-space) (★2182 · TypeScript) — A desktop app to prototype agent ideas, inspect every harness step, replay failures, and evaluate performance, all in one place. Local-first, cloud-ready for ma
+- [dlundqvist/xone](https://github.com/dlundqvist/xone) (★1021 · C) — Linux kernel driver for Xbox One and Xbox Series X|S accessories
+- [dylan-buck/Hermes-iOS](https://github.com/dylan-buck/Hermes-iOS) (★132 · Swift) — Hermes agents don't have iPhones. Now yours does. This app gives Hermes camera, mic, health data, location, and notifications. All available in one MCP tool.
+- [erik-sutton95/OpenPocketCine](https://github.com/erik-sutton95/OpenPocketCine) (★461 · Swift) — Open-source iOS and Android field monitor for DJI Osmo Pocket cameras.
+- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) (★159100 · Rust) — A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Grok Build & Hermes Agent. Only official website: ccswitch.io
+- [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) (★25404 · PHP) — Firefly III: a personal finances manager
+- [fxgl/steamac](https://github.com/fxgl/steamac) (★3531 · Swift) — Valve's official ARM64 SteamOS in a lightweight VM on Apple Silicon: libkrun + Venus + MoltenVK, controllers, CoreAudio sound
+- [glifocat/nanoclaw-glifocat](https://github.com/glifocat/nanoclaw-glifocat) (★2 · TypeScript) — NanoClaw fork — customizations, upstream contributions and experimentation
+- [gxjansen/claude-code-meter](https://github.com/gxjansen/claude-code-meter) (★93 · JavaScript) — macOS desktop widget showing Claude Code usage limits (5-hour and 7-day windows) in real time. Built for Ubersicht.
+- [hex/claude-sessions](https://github.com/hex/claude-sessions) (★57 · Shell) — Session manager for Claude Code with automatic documentation and artifact tracking
+- [iFurySt/open-computer-use](https://github.com/iFurySt/open-computer-use) (★3157 · Swift) — 👾 Open Computer Use – Open-Source Alternative to Codex Computer Use
+- [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) (★34657 · TypeScript) — Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you lik
+- [iiroak/Kindle-Filler-Disk](https://github.com/iiroak/Kindle-Filler-Disk) (★549 · PowerShell) — No upstream description.
+- [imputnet/helium](https://github.com/imputnet/helium) (★23340 · C++) — Private, fast, and honest web browser
+- [janeczku/calibre-web](https://github.com/janeczku/calibre-web) (★18650 · Fluent) — :books: Web app for browsing, reading and downloading eBooks stored in a Calibre database
+- [jordanbaird/Ice](https://github.com/jordanbaird/Ice) (★30158 · Swift) — Powerful menu bar manager for macOS
+- [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (★16426 · C++) — Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet conne
+- [koreader/koreader](https://github.com/koreader/koreader) (★31559 · Lua) — An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices
+- [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) (★21936 · Rust) — Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
+- [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) (★29082 · Swift) — Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.
+- [marcus-crane/october](https://github.com/marcus-crane/october) (★243 · Go) — A simple GUI for retrieving Kobo highlights and syncing them with Readwise
+- [mizorewww/laya-coreml](https://github.com/mizorewww/laya-coreml) (★1651 · Python) — Local Laya typed decisions on Apple Core ML and Neural Engine. Validated ports, ~5 ms short decisions on M3 Max, reproducible speed and energy benchmarks.
+- [mizorewww/laya-mlx](https://github.com/mizorewww/laya-mlx) (★7142 · Python) — Native MLX runtime for Laya typed decision models — 7–14 ms short decisions on M3 Max. No text generation, PyTorch, or cloud API.
+- [mvanhorn/agentcookie](https://github.com/mvanhorn/agentcookie) (★890 · Go) — Your agent runs on a Mac that isn't your daily driver. agentcookie keeps its sessions in sync with the Mac you actually browse on, continuously, encrypted over
+- [nashsu/llm_wiki](https://github.com/nashsu/llm_wiki) (★22075 · TypeScript) — LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. Instead of traditional
+- [nexu-io/open-design](https://github.com/nexu-io/open-design) (★110951 · TypeScript) — 🎨 Best DeepSeek Harness Design Plugin. The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes the design engine: pr
+- [nightly-labs/openbot](https://github.com/nightly-labs/openbot) (★14115 · TypeScript) — A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control,
+- [nisargkolhe/arcify](https://github.com/nisargkolhe/arcify) (★62 · JavaScript) — A sidebar extension that replicates Arc browser's tab management system
+- [omacom/omarchy](https://github.com/omacom/omarchy) (★48079 · Shell) — Beautiful, Modern & Opinionated Linux
+- [onlook-dev/onlook](https://github.com/onlook-dev/onlook) (★28162 · TypeScript) — The Cursor for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your React App with AI
+- [openclaw/clickclack](https://github.com/openclaw/clickclack) (★326 · Go) — ClickClackClaw - The chat app with claws.
+- [oraios/serena](https://github.com/oraios/serena) (★31951 · Python) — A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent
+- [paperclipai/paperclip](https://github.com/paperclipai/paperclip) (★119311 · TypeScript) — The open-source app everyone uses to manage agents at work
+- [pierregoutheraud/volet](https://github.com/pierregoutheraud/volet) (★15 · TypeScript) — Volet chrome extension - Arc like vertical tabs system
+- [qarmin/czkawka](https://github.com/qarmin/czkawka) (★35770 · Fluent) — Multi functional app to find duplicates, empty folders, similar images etc.
+- [raullenchai/Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) (★4224 · Python) — The fastest local AI engine for Apple Silicon. 4.2x faster than Ollama, 0.08s cached TTFT, 100% tool calling. 17 tool parsers, prompt cache, reasoning separatio
+- [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) (★30399 · Swift) — Move and resize windows on macOS with keyboard shortcuts and snap areas
+- [skibitsky/alfred-timing](https://github.com/skibitsky/alfred-timing) (★36 · JavaScript) — ⏳ Alfred workflow for Timing app
+- [stablyai/orca](https://github.com/stablyai/orca) (★155134 · TypeScript) — Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime.
+- [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) (★3627 · Python) — Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool
+- [thaw-app/Thaw](https://github.com/thaw-app/Thaw) (★13025 · Swift) — The open source menu bar manager
+- [thewh1teagle/vibe](https://github.com/thewh1teagle/vibe) (★8317 · Rust) — Transcribe on your own!
+- [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) (★43025 · Rust) — OpenHuman is an open source agent harness with local-first memory, agent orchestration, and workflows
+- [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) (★82262 · TypeScript) — There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privac
+- [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) (★16006) — A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code
+- [trycua/cua](https://github.com/trycua/cua) (★34129 · Rust) — Scale computer-use 2.0 with open-source drivers, cross-OS fleets, and benchmarks for training, evaluation, and data generation.
+- [twpayne/chezmoi](https://github.com/twpayne/chezmoi) (★22447 · Go) — Manage your dotfiles across multiple diverse machines, securely.
+- [usebasejump/basejump](https://github.com/usebasejump/basejump) (★938 · PLpgSQL) — Teams, personal accounts, permissions and billing for your Supabase app
+- [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) (★28012 · Rust) — Computer use CLI for AI agents
+- [vercel-labs/native](https://github.com/vercel-labs/native) (★7873 · Zig) — Toolkit for building native desktop apps
+- [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) (★37442 · Swift) — Free and open-source macOS menu bar toolkit.
+- [warpdotdev/warp](https://github.com/warpdotdev/warp) (★66214 · Rust) — Warp is an agentic development environment, born out of the terminal.

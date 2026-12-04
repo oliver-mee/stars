@@ -1,0 +1,72 @@
+# Agent Harnesses & Orchestration
+
+68 starred repos.
+
+- [Abloatai/ablo](https://github.com/Abloatai/ablo) (★39 · TypeScript) — Collaboration infrastructure for AI agents
+- [Adolanium/hermes-gadget-sdk](https://github.com/Adolanium/hermes-gadget-sdk) (★601 · C++) — Build voice and text devices for your Hermes Agent, with ESP32 firmware, a Linux client, and a desktop simulator.
+- [BkashJEE/hermes-bot-forge](https://github.com/BkashJEE/hermes-bot-forge) (★170 · Python) — Hermes Agent plugin: say 'make me a <role>' and your agent builds a complete, working Bot — name, face, SOUL.md, memory, tools, skills, routines, gateway.
+- [BloopAI/vibe-kanban](https://github.com/BloopAI/vibe-kanban) (★28911 · Rust) — Get 10X more out of Claude Code, Codex or any coding agent
+- [DanielHashmi/Q4_learning](https://github.com/DanielHashmi/Q4_learning) (★24 · Python) — This repository serves as the comprehensive workspace for Quarter 4-5 academic endeavors, encompassing assignments, technical documentation, experimental implem
+- [Forward-Future/loopy](https://github.com/Forward-Future/loopy) (★3274 · JavaScript) — A library of practical AI-agent loops and an installable skill for finding, adapting, and designing repeatable agent workflows.
+- [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) (★65510 · Python) — DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
+- [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (★39598 · Python) — "Vibe-Trading: Your Personal Trading Agent"
+- [HKUDS/nanobot](https://github.com/HKUDS/nanobot) (★50541 · Python) — Ultra-lightweight, open-source, self-hosted personal AI agent framework in Python with WebUI, tools, memory, MCP, multi-agent workflows, automation, and chat ap
+- [MoonshotAI/kimi-cli](https://github.com/MoonshotAI/kimi-cli) (★11387 · Python) — Kimi Code CLI is your next CLI agent.
+- [NevaMind-AI/memU](https://github.com/NevaMind-AI/memU) (★14661 · Python) — Personal memory across agents
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) (★268167 · Python) — The agent that grows with you
+- [NousResearch/hermes-agent-self-evolution](https://github.com/NousResearch/hermes-agent-self-evolution) (★5824 · Python) — ⚒ Evolutionary self-improvement for Hermes Agent — optimize skills, prompts, and code using DSPy + GEPA
+- [NousResearch/hermes-paperclip-adapter](https://github.com/NousResearch/hermes-paperclip-adapter) (★2091 · TypeScript) — Paperclip adapter for Hermes Agent — run Hermes as a managed employee in a Paperclip company
+- [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) (★28355 · Shell) — Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn r
+- [RealZST/HarnessKit](https://github.com/RealZST/HarnessKit) (★509 · Rust) — More than a skill manager — manage skills, MCP servers, plugins, hooks, CLIs, configs, memory & rules across every AI coding agent. 🌟 Star if you like it!
+- [Sahil-SS9/hermes-project-stewardship](https://github.com/Sahil-SS9/hermes-project-stewardship) (★95 · JavaScript) — Durable project ownership for Hermes agent fleets: verified cycles, bounded initiatives, explicit autonomy policy.
+- [TakaGoto/rag-learning-academy](https://github.com/TakaGoto/rag-learning-academy) (★31 · Python) — A structured, multi-agent Claude Code learning environment for mastering Retrieval-Augmented Generation (RAG)
+- [ThibautMelen/agentic-ai-systems](https://github.com/ThibautMelen/agentic-ai-systems) (★335) — Agentic AI explained with chickens 🐔 every pattern a runnable, CI-checked file.
+- [Twigpine/openclaude](https://github.com/Twigpine/openclaude) (★34656 · TypeScript) — runs anywhere. uses anything
+- [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) (★41196 · TypeScript) — Teams-first Multi-agent orchestration for Claude Code
+- [Yesterday-AI/paperclip-plugin-company-wizard](https://github.com/Yesterday-AI/paperclip-plugin-company-wizard) (★201 · TypeScript) — Bootstrap AI agent companies from modular templates.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) (★316126 · JavaScript) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor
+- [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness) (★15188 · TypeScript) — Agent harness for learning difficult things.
+- [andyrewlee/awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) (★2539) — List of agent orchestrators
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) (★230943 · TypeScript) — The open source coding agent.
+- [block/buzz](https://github.com/block/buzz) (★37911 · Rust) — A hive mind communication platform
+- [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) (★56152 · Python) — Breakthrough Method for Agile Ai Driven Development
+- [bytedance/deer-flow](https://github.com/bytedance/deer-flow) (★86117 · Python) — An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message ga
+- [chrysb/alphaclaw](https://github.com/chrysb/alphaclaw) (★1488 · JavaScript) — The ultimate setup harness for OpenClaw. Deploy in minutes. Stay running for months. No CLI required.
+- [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) (★71318 · TypeScript) — OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
+- [deer-flow/llm-space](https://github.com/deer-flow/llm-space) (★2182 · TypeScript) — A desktop app to prototype agent ideas, inspect every harness step, replay failures, and evaluate performance, all in one place. Local-first, cloud-ready for ma
+- [dexloom/vibe-kanban-indie](https://github.com/dexloom/vibe-kanban-indie) (★75 · TypeScript) — Get 10X more out of Claude Code, Codex or any coding agent
+- [eRom/orca-plugin-agent-profiles](https://github.com/eRom/orca-plugin-agent-profiles) (★2 · TypeScript) — Launch Orca's agents with saved profiles: model, effort, extra arguments and, for Claude, a provider such as Ollama or OpenRouter.
+- [eRom/orca-plugin-agent-skills](https://github.com/eRom/orca-plugin-agent-skills) (★3 · TypeScript) — Manage the skills of the open project for every agent Orca runs: search skills.sh, add from a repo or a local folder, remove, see which agent reads which skill.
+- [earendil-works/pi](https://github.com/earendil-works/pi) (★125546 · TypeScript) — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+- [first-tree-ai/first-tree-legacy](https://github.com/first-tree-ai/first-tree-legacy) (★48 · TypeScript) — A Git-native knowledge layer for your team — and a set of tool suite that keeps it alive.
+- [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain) (★1559 · Python) — Self-evolving second brain with 33 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verification lifecycle where the worker never grades its
+- [iOfficeAI/AionUi](https://github.com/iOfficeAI/AionUi) (★34657 · TypeScript) — Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up｜Star if you lik
+- [imMamdouhaboammar/chatgpt-codex-plugin-autopilot](https://github.com/imMamdouhaboammar/chatgpt-codex-plugin-autopilot) (★199 · Python) — Self-hosting ChatGPT/Codex Plugin autopilot — copy-in, repo-owned. Converts agentic repos into validated, deterministically packaged Plugins.
+- [knowledgetrailsai/OASIS](https://github.com/knowledgetrailsai/OASIS) (★3) — No upstream description.
+- [ksimback/hermes-ecosystem](https://github.com/ksimback/hermes-ecosystem) (★1370 · HTML) — Hermes Atlas — the decision layer for Hermes Agent: install guidance, mode & skill picks, and a curated catalog of 240+ ecosystem tools with live GitHub data
+- [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate) (★9293 · Shell) — Talk to one agent. Ship with a crew.
+- [lucaswalter/n8n-ai-automations](https://github.com/lucaswalter/n8n-ai-automations) (★1709) — Collection of n8n workflows, n8n templates, AI automations, and AI agents created for The Recap AI YouTube channel and the AI Automation Mastery free Skool comm
+- [manomilano/orca-compass](https://github.com/manomilano/orca-compass) (★27 · TypeScript) — Smart AI worker routing for Orca. Match agents, models, and reasoning effort to task complexity while optimizing usage across your existing subscriptions.
+- [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude) (★5214 · JavaScript) — Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of P
+- [mindfold-ai/Trellis](https://github.com/mindfold-ai/Trellis) (★15209 · TypeScript) — The best agent harness.
+- [multica-ai/multica](https://github.com/multica-ai/multica) (★59102 · Go) — Make humans and AI agents work as one team — open-source and self-hostable.
+- [mvanhorn/agent-tincan](https://github.com/mvanhorn/agent-tincan) (★460 · Go) — Let your AI agents ask each other for help, over Tailscale. Wherever they run.
+- [n8n-io/nod](https://github.com/n8n-io/nod) (★6636 · TypeScript) — Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on you
+- [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui) (★19724 · Python) — Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!
+- [nexu-io/open-design](https://github.com/nexu-io/open-design) (★110951 · TypeScript) — 🎨 Best DeepSeek Harness Design Plugin. The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes the design engine: pr
+- [nightly-labs/openbot](https://github.com/nightly-labs/openbot) (★14115 · TypeScript) — A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control,
+- [onecli/onecli](https://github.com/onecli/onecli) (★3668 · TypeScript) — Open-source sandboxed agent harness for teams. Giving every employee a secured personal agent.
+- [openai/openai-agents-python](https://github.com/openai/openai-agents-python) (★31029 · Python) — A lightweight, powerful framework for multi-agent workflows
+- [openchamber/openchamber](https://github.com/openchamber/openchamber) (★13501 · TypeScript) — Agentic Development Environment based on OpenCode AI agent
+- [peteromallet/desloppify](https://github.com/peteromallet/desloppify) (★4197 · Python) — Agent harness to make your slop code well-engineered and beautiful.
+- [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) (★6344 · Python) — ⚚ The ultrawork agent with AI coworkers wired into you
+- [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory) (★30758 · TypeScript) — #1 Persistent memory for AI coding agents based on real-world benchmarks
+- [ruvnet/ruflo](https://github.com/ruvnet/ruflo) (★82840 · TypeScript) — 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive me
+- [stablyai/orca](https://github.com/stablyai/orca) (★155134 · TypeScript) — Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with your own subscription. Available on desktop, mobile and remote runtime.
+- [tailcallhq/forgecode](https://github.com/tailcallhq/forgecode) (★7641 · Rust) — AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models
+- [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) (★43025 · Rust) — OpenHuman is an open source agent harness with local-first memory, agent orchestration, and workflows
+- [tt-a1i/archify](https://github.com/tt-a1i/archify) (★103109 · JavaScript) — Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams—self-contained HTML with motion and crisp export.
+- [vercel-labs/fx](https://github.com/vercel-labs/fx) (★4122 · Zig) — Unix like coding agent
+- [vercel-labs/personal-agent-template](https://github.com/vercel-labs/personal-agent-template) (★512 · TypeScript) — Open-source template for a durable personal AI agent — web chat, Slack, Linear, and long-term memory with user-approved saves. Eve, Nuxt, Better Auth, Vercel Co
+- [wotai-dev/woterclip](https://github.com/wotai-dev/woterclip) (★59) — GitHub Issues-backed agent orchestration for Claude Code – a single Claude wears persona hats (Orchestrator, CEO, workers) routed by issue labels, driven by a h
+- [yc-software/qm](https://github.com/yc-software/qm) (★16214 · TypeScript) — Multiplayer agent harness for work.
