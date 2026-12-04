@@ -1,78 +1,39 @@
-# MCP Servers
+# MCP Servers & Tooling
 
-74 starred repos.
+27 starred repos.
 
-- [Antonytm/figma-mcp-server](https://github.com/Antonytm/figma-mcp-server) (★179 · TypeScript) — No upstream description.
-- [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) (★107916 · Python) — 🕷️ An adaptive Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceN
-- [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) (★37354 · TypeScript) — Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.
-- [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) (★49582 · C) — Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations
-- [Epistates/turbomcp](https://github.com/Epistates/turbomcp) (★100 · Rust) — A full featured, enterprise grade rust MCP SDK
-- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) (★156809 · Python) — Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini
-- [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) (★39598 · Python) — "Vibe-Trading: Your Personal Trading Agent"
-- [HKUDS/nanobot](https://github.com/HKUDS/nanobot) (★50541 · Python) — Ultra-lightweight, open-source, self-hosted personal AI agent framework in Python with WebUI, tools, memory, MCP, multi-agent workflows, automation, and chat ap
-- [HexRaysSA/ida-mcp](https://github.com/HexRaysSA/ida-mcp) (★1728 · Python) — Official Hex-Rays IDA MCP Server.
-- [JSBtechnologies/FastRMCP](https://github.com/JSBtechnologies/FastRMCP) (★3 · Rust) — FastRMCP: The high-level, ergonomic, and production-focused framework for building Model Context Protocol (MCP) servers in Rust. Inspired by FastMCP and FastAPI
-- [Manavarya09/design-extract](https://github.com/Manavarya09/design-extract) (★5270 · HTML) — Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-plat
-- [NevaMind-AI/memU](https://github.com/NevaMind-AI/memU) (★14661 · Python) — Personal memory across agents
-- [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) (★28872 · Python) — 🚀 The fast, Pythonic way to build MCP servers and clients.
-- [PrefectHQ/fastmcp-ts](https://github.com/PrefectHQ/fastmcp-ts) (★100 · TypeScript) — The official FastMCP TypeScript library for building MCP servers, clients, and apps 🏎️ 🏎️ 🏎️
-- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) (★31109 · TypeScript) — An open-source AI coding agent that lives in your terminal.
-- [RealZST/HarnessKit](https://github.com/RealZST/HarnessKit) (★509 · Rust) — More than a skill manager — manage skills, MCP servers, plugins, hooks, CLIs, configs, memory & rules across every AI coding agent. 🌟 Star if you like it!
-- [Rich627/whatsapp-claude-plugin](https://github.com/Rich627/whatsapp-claude-plugin) (★132 · TypeScript) — Claude Code WhatsApp channel plugin — run AI directly from WhatsApp, voice transcription, remote tool approval, access control. No API keys, no Docker, just a l
-- [Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server](https://github.com/Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server) (★407 · Python) — Kindly Web Search MCP Server: Web search + robust content retrieval for AI coding tools (Claude Code, Codex, Cursor, GitHub Copilot, Gemini, etc.) and AI agents
-- [ThibautMelen/agentic-ai-systems](https://github.com/ThibautMelen/agentic-ai-systems) (★335) — Agentic AI explained with chickens 🐔 every pattern a runnable, CI-checked file.
-- [VinayakHyde/claude-anki-flashcard-rules](https://github.com/VinayakHyde/claude-anki-flashcard-rules) (★7) — Opinionated rules for generating high-quality Anki flashcards with Claude Code + Anki MCP. Covers general, math (4-layer architecture with custom note types), c
+- [App & Service Connectors](#app--service-connectors) (18)
+- [MCP SDKs & Tool Gateways](#mcp-sdks--tool-gateways) (9)
+
+## App & Service Connectors
+
 - [a-bonus/google-docs-mcp](https://github.com/a-bonus/google-docs-mcp) (★694 · TypeScript) — The Ultimate Google Docs, Sheets, Drive, Gmail, & Google Calendar MCP Server. This MCP (primarily for use in Claude Desktop) gains full access to your google su
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) (★316126 · JavaScript) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor
-- [agentic-community/mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry) (★1083 · Python) — Enterprise-ready MCP Gateway & Registry that centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and unified access for b
-- [agentplugins/agent-plugins-spec](https://github.com/agentplugins/agent-plugins-spec) (★1500) — Agent Plugins Specification v1.0.0 — A minimal standard for packaging agent extensions into distributable plugins
-- [anomalyco/browse](https://github.com/anomalyco/browse) (★1284 · TypeScript) — Let your AI agents use your real browser: an MCP server and a Chromium extension
-- [basicmachines-co/basic-memory](https://github.com/basicmachines-co/basic-memory) (★4831 · Python) — AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN
+- [Antonytm/figma-mcp-server](https://github.com/Antonytm/figma-mcp-server) (★179 · TypeScript) — No upstream description.
 - [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) (★6428 · Java) — Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations
-- [buildomator/buildomator](https://github.com/buildomator/buildomator) (★104 · TypeScript) — A structured plan/execute/verify coding workflow for Claude Code: atomic commits, MCP-backed project state, ~92% lower per-turn token overhead, cross-session me
-- [caiovicentino/polymarket-mcp-server](https://github.com/caiovicentino/polymarket-mcp-server) (★764 · Python) — 🤖 AI-Powered MCP Server for Polymarket - Enable Claude to trade prediction markets with 45 tools, real-time monitoring, and enterprise-grade safety features
-- [caliber-ai-org/ai-setup](https://github.com/caliber-ai-org/ai-setup) (★1319 · TypeScript) — Continuously sync your AI setups with one command. Codebase tailor suited agent skills, MCPs and config files for Claude Code, Cursor, and Codex.
-- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) (★92116 · TypeScript) — Never stop coding. Free MIT AI gateway: one endpoint, 352 providers (150+ free), 1200+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Clau
-- [codexu/note-gen](https://github.com/codexu/note-gen) (★13093 · TypeScript) — Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.
 - [cso1z/Feishu-MCP](https://github.com/cso1z/Feishu-MCP) (★753 · TypeScript) — Feishu / Lark 飞书文档与任务管理工具，支持 MCP 服务器和 CLI + Skill 两种使用方式，可无缝集成 Cursor、Claude Code、Cline 等 AI 编码工具
 - [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) (★23344 · TypeScript) — A MCP for Claude Desktop / Claude Code / Windsurf / Cursor to build n8n workflows for you
 - [davehenke/rekordbox-mcp](https://github.com/davehenke/rekordbox-mcp) (★140 · Python) — Open Source MCP for Rekordbox DJ
-- [dograh-hq/dograh](https://github.com/dograh-hq/dograh) (★6328 · Python) — Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across  Speech to Speech or LLM/STT/TTS, with a visual workflow builder
 - [dylan-buck/Hermes-iOS](https://github.com/dylan-buck/Hermes-iOS) (★132 · Swift) — Hermes agents don't have iPhones. Now yours does. This app gives Hermes camera, mic, health data, location, and notifications. All available in one MCP tool.
-- [every-app/open-seo](https://github.com/every-app/open-seo) (★29590 · TypeScript) — Open source alternative to Semrush and Ahrefs
-- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) (★159100 · Rust) — A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Grok Build & Hermes Agent. Only official website: ccswitch.io
-- [fastxyz/skill-optimizer](https://github.com/fastxyz/skill-optimizer) (★87 · TypeScript) — Benchmark, evaluate, and optimize skills to ensure reliable performance across all LLMs
-- [grooverLab/fable](https://github.com/grooverLab/fable) (★19 · Python) — High-fidelity transcript memory for Claude Code — index every session, recall byte-identical, search, prune, compose. Local-first, stdlib-only, MCP.
 - [hamr0/beeperbox](https://github.com/hamr0/beeperbox) (★39 · JavaScript) — Plug your AI agent into 50+ messengers (WhatsApp, iMessage, Signal, Telegram, Slack…) through one MCP endpoint. Two modes: a self-contained Docker container (he
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) (★95560 · TypeScript) — Write HTML. Render video. Built for agents.
-- [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) (★8264 · Python) — The Unofficial and Awesome Home Assistant MCP Server
-- [howardpen9/hermes-gbrain-bridge](https://github.com/howardpen9/hermes-gbrain-bridge) (★70 · TypeScript) — Convert Hermes / OpenClaw agent memory (JSONL sessions, MEMORY.md) to markdown for gBrain ingest
-- [iFurySt/open-browser-use](https://github.com/iFurySt/open-browser-use) (★440 · JavaScript) — 🔮 Platform-neutral Browser Use for AI agents: real Chrome automation with a CLI + SDKs, no lock-in, dead simple.
+- [HexRaysSA/ida-mcp](https://github.com/HexRaysSA/ida-mcp) (★1728 · Python) — Official Hex-Rays IDA MCP Server.
 - [jgraph/drawio-mcp](https://github.com/jgraph/drawio-mcp) (★5938 · JavaScript) — No upstream description.
-- [jordanrendric/claude-video-vision](https://github.com/jordanrendric/claude-video-vision) (★1557 · TypeScript) — Give Claude the ability to watch and understand videos — Claude Code plugin with frame extraction and multimodal audio analysis
-- [k1p1l0/claude-telegram-supercharged](https://github.com/k1p1l0/claude-telegram-supercharged) (★148 · TypeScript) — Supercharged Claude Code Official Telegram plugin — threading, voice messages 2 ways, stickers, GIFs, reactions, MarkdownV2 & more. Drop-in replacement.
-- [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) (★5072 · Python) — The agent that turns websites into APIs!
-- [kitze/skillbox](https://github.com/kitze/skillbox) (★283 · TypeScript) — Self-hosted, versioned skills library for AI agents. MCP, scoped clients, and optional Jev recommendations.
-- [kody-hq/kody](https://github.com/kody-hq/kody) (★1043 · TypeScript) — 🐨 Your assistant's home — the memory, keys, code, and automations your AI agent keeps, portable across every MCP host. Built on Cloudflare Workers.
 - [larksuite/lark-openapi-mcp](https://github.com/larksuite/lark-openapi-mcp) (★882 · TypeScript) — 飞书/Lark官方 OpenAPI MCP
-- [macro-inc/macro](https://github.com/macro-inc/macro) (★6766 · Rust) — Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.
 - [makenotion/notion-mcp-server](https://github.com/makenotion/notion-mcp-server) (★4737 · TypeScript) — Official Notion MCP Server
-- [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) (★9281 · Go) — A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.
-- [mbailey/voicemode](https://github.com/mbailey/voicemode) (★1495 · Python) — Natural voice conversations with Claude Code
-- [mksglu/context-mode](https://github.com/mksglu/context-mode) (★34754 · JavaScript) — Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and   enforces routing across 17 platforms via
-- [modelscope/FunASR](https://github.com/modelscope/FunASR) (★21216 · Python) — Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP servin
 - [nailuoGG/anki-mcp-server](https://github.com/nailuoGG/anki-mcp-server) (★257 · TypeScript) — MCP server for Anki via AnkiConnect
 - [nspady/google-calendar-mcp](https://github.com/nspady/google-calendar-mcp) (★1224 · TypeScript) — MCP integration for Google Calendar to manage events.
-- [onecli/onecli](https://github.com/onecli/onecli) (★3668 · TypeScript) — Open-source sandboxed agent harness for teams. Giving every employee a secured personal agent.
-- [open-webui/open-webui](https://github.com/open-webui/open-webui) (★160193 · Svelte) — User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
 - [oraios/serena](https://github.com/oraios/serena) (★31951 · Python) — A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent
-- [renezander030/agentic-task-system](https://github.com/renezander030/agentic-task-system) (★19 · JavaScript) — CLI + MCP for agent context: a task layer over TickTick, Notion, GitHub, Obsidian & more (RRF retrieval, provenance, reviewed writes, undo) plus a knowledge-gra
-- [rust-mcp-stack/rust-mcp-sdk](https://github.com/rust-mcp-stack/rust-mcp-sdk) (★204 · Rust) — A high-performance, asynchronous toolkit for building MCP servers and clients in Rust.
-- [ruvnet/ruflo](https://github.com/ruvnet/ruflo) (★82840 · TypeScript) — 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive me
+- [Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server](https://github.com/Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server) (★407 · Python) — Kindly Web Search MCP Server: Web search + robust content retrieval for AI coding tools (Claude Code, Codex, Cursor, GitHub Copilot, Gemini, etc.) and AI agents
 - [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) (★3627 · Python) — Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool
-- [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) (★43025 · Rust) — OpenHuman is an open source agent harness with local-first memory, agent orchestration, and workflows
-- [udecode/plate](https://github.com/udecode/plate) (★16731 · TypeScript) — Rich-text editor with AI and shadcn/ui
-- [unbrowse-ai/unbrowse](https://github.com/unbrowse-ai/unbrowse) (★959 · Rust) — Connect your agents to any app’s APIs directly, bypassing antibot. Earn while contributing to the agentic internet.
-- [upstash/context7](https://github.com/upstash/context7) (★65854 · TypeScript) — Context7 Platform -- Up-to-date code documentation for LLMs and AI code editors
 - [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) (★10522 · JavaScript) — This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities
-- [yvgude/lean-ctx](https://github.com/yvgude/lean-ctx) (★3973 · Rust) — LeanCTX — Context Intelligence for AI systems.
+
+## MCP SDKs & Tool Gateways
+
+- [Agent-Card/ai-catalog](https://github.com/Agent-Card/ai-catalog) (★253 · Python) — Working repository for common AI Card standard
+- [agentic-community/mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry) (★1083 · Python) — Enterprise-ready MCP Gateway & Registry that centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and unified access for b
+- [ards-project/ard-spec](https://github.com/ards-project/ard-spec) (★516 · Python) — Agentic Resource Discovery (ARD) specification
+- [Epistates/turbomcp](https://github.com/Epistates/turbomcp) (★100 · Rust) — A full featured, enterprise grade rust MCP SDK
+- [JSBtechnologies/FastRMCP](https://github.com/JSBtechnologies/FastRMCP) (★3 · Rust) — FastRMCP: The high-level, ergonomic, and production-focused framework for building Model Context Protocol (MCP) servers in Rust. Inspired by FastMCP and FastAPI
+- [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) (★9281 · Go) — A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools.
+- [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) (★28872 · Python) — 🚀 The fast, Pythonic way to build MCP servers and clients.
+- [PrefectHQ/fastmcp-ts](https://github.com/PrefectHQ/fastmcp-ts) (★100 · TypeScript) — The official FastMCP TypeScript library for building MCP servers, clients, and apps 🏎️ 🏎️ 🏎️
+- [rust-mcp-stack/rust-mcp-sdk](https://github.com/rust-mcp-stack/rust-mcp-sdk) (★204 · Rust) — A high-performance, asynchronous toolkit for building MCP servers and clients in Rust.
