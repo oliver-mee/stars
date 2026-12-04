@@ -2,176 +2,208 @@
 
 173 starred repos.
 
-- [0x676e67/wreq](https://github.com/0x676e67/wreq) (★1140 · Rust) — An ergonomic, privacy-aware Rust HTTP Client
-- [Agent-Card/ai-catalog](https://github.com/Agent-Card/ai-catalog) (★253 · Python) — Working repository for common AI Card standard
+- [Terminal & Shell](#terminal--shell) (36)
+- [Editors & Language Tools](#editors--language-tools) (3)
+- [Git & GitHub](#git--github) (4)
+- [Build, Test & Debug](#build-test--debug) (6)
+- [Libraries & SDKs](#libraries--sdks) (36)
+- [Coding Agents & Harnesses](#coding-agents--harnesses) (19)
+- [Agent Context & Routing](#agent-context--routing) (27)
+- [Skills, Plugins & Guides](#skills-plugins--guides) (42)
+
+## Terminal & Shell
+
+- [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide) (★41005 · Rust) — Jump to frequently used directories with a smarter `cd`.
 - [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) (★39591 · Rust) — Hundreds of models & providers. One command to find what runs on your hardware.
 - [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) (★37602 · JavaScript) — Unrestricted Open-source alternative to AI video platforms — Free AI image & video generation studio with 600+ models (Flux, Midjourney, Kling, Sora, Veo). No c
-- [AnthonyDavidAdams/zero-employee-company-book](https://github.com/AnthonyDavidAdams/zero-employee-company-book) (★765) — Headcount Zero: How to Build an AI-Run Company with Paperclip
-- [AvdLee/SwiftUI-Agent-Skill](https://github.com/AvdLee/SwiftUI-Agent-Skill) (★3954 · Python) — Add expert SwiftUI Best Practices guidance to your AI coding tool (Agent Skills open format).
-- [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) (★35392 · Python) — Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 30/30 tests passed.
-- [Dan-Cleary/fdestack](https://github.com/Dan-Cleary/fdestack) (★55 · Shell) — Claude Code skill pack for forward-deployed engineers — customer context, discovery, scope, value framing, POC, integration. Git-backed, no service deps.
-- [Dicklesworthstone/coding_agent_session_search](https://github.com/Dicklesworthstone/coding_agent_session_search) (★1316 · Rust) — Unified TUI and CLI to index and search your local coding agent session history across 11+ providers (Codex, Claude, Gemini, Cursor, Aider, etc.)
-- [Dicklesworthstone/frankentui](https://github.com/Dicklesworthstone/frankentui) (★304 · Rust) — High-performance terminal UI kernel in Rust: diff-based rendering, inline mode, RAII cleanup, a large widget set, resizable pane workspaces, and web/WASM backen
-- [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) (★95400 · TypeScript) — Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude C
-- [EveryInc/proof-sdk](https://github.com/EveryInc/proof-sdk) (★1128 · TypeScript) — Proof SDK: open-source collaborative editor, provenance model, and agent HTTP bridge
-- [Git-on-my-level/self-improving-agent-ecosystem](https://github.com/Git-on-my-level/self-improving-agent-ecosystem) (★64 · Python) — Reference architecture, contracts, skills, and fixtures for safe evaluator-driven self-improving ecosystems.
-- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) (★156809 · Python) — Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini
-- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) (★70734 · Python) — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
-- [Manavarya09/design-extract](https://github.com/Manavarya09/design-extract) (★5270 · HTML) — Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-plat
-- [OneUptime/oneuptime](https://github.com/OneUptime/oneuptime) (★7873 · TypeScript) — Complete open-source monitoring and observability platform.
-- [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (★85435 · Python) — World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI c
-- [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) (★28355 · Shell) — Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn r
-- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) (★117059 · Python) — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-- [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) (★28872 · Python) — 🚀 The fast, Pythonic way to build MCP servers and clients.
-- [PrefectHQ/fastmcp-ts](https://github.com/PrefectHQ/fastmcp-ts) (★100 · TypeScript) — The official FastMCP TypeScript library for building MCP servers, clients, and apps 🏎️ 🏎️ 🏎️
-- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) (★31109 · TypeScript) — An open-source AI coding agent that lives in your terminal.
-- [RAIT-09/obsidian-agent-client](https://github.com/RAIT-09/obsidian-agent-client) (★2494 · TypeScript) — Bring AI agents into Obsidian via Agent Client Protocol (ACP), such as Claude Code, Codex and Gemini CLI.
-- [RealZST/HarnessKit](https://github.com/RealZST/HarnessKit) (★509 · Rust) — More than a skill manager — manage skills, MCP servers, plugins, hooks, CLIs, configs, memory & rules across every AI coding agent. 🌟 Star if you like it!
-- [SaladDay/cc-switch-cli](https://github.com/SaladDay/cc-switch-cli) (★5665 · Rust) — ⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.
-- [Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server](https://github.com/Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server) (★407 · Python) — Kindly Web Search MCP Server: Web search + robust content retrieval for AI coding tools (Claude Code, Codex, Cursor, GitHub Copilot, Gemini, etc.) and AI agents
-- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) (★188274 · Python) — AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.
-- [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) (★18117 · Python) — The open-source agent for CI/CD reliability.
-- [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) (★37771) — A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
-- [Wei-Shaw/claude-relay-service](https://github.com/Wei-Shaw/claude-relay-service) (★12853 · JavaScript) — CRS-自建Claude Code镜像，一站式开源中转服务，让 Claude、OpenAI、Gemini、Droid 订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。
-- [Yesterday-AI/paperclip-plugin-company-wizard](https://github.com/Yesterday-AI/paperclip-plugin-company-wizard) (★201 · TypeScript) — Bootstrap AI agent companies from modular templates.
-- [ai-for-developers/awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools) (★2337) — A curated list of AI-powered coding tools
-- [ajeetdsouza/zoxide](https://github.com/ajeetdsouza/zoxide) (★41005 · Rust) — A smarter cd command. Supports all major shells.
-- [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) (★16751 · Rust) — Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors
-- [andyrewlee/awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) (★2539) — List of agent orchestrators
 - [anomalyco/clip](https://github.com/anomalyco/clip) (★24 · Rust) — Clip: double-tap ⌃ to record your screen, trim, crop and paste. A Rune app for macOS.
-- [anomalyco/opentui](https://github.com/anomalyco/opentui) (★13997 · TypeScript) — OpenTUI is a library to build terminal user interfaces (TUI)
 - [anomalyco/opentui-index](https://github.com/anomalyco/opentui-index) (★23 · MDX) — OpenTUI packages
-- [anomalyco/rune](https://github.com/anomalyco/rune) (★9442 · Rust) — Rune: Native UI framework
-- [anomalyco/sst](https://github.com/anomalyco/sst) (★26484 · TypeScript) — Build full-stack apps on your own infrastructure.
-- [anomalyco/strobe](https://github.com/anomalyco/strobe) (★186 · Rust) — Measure and explain performance: web pages, Electron apps, Bun/Node, any process. Agent-native CLI + MCP.
-- [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) (★10196 · TypeScript) — No upstream description.
-- [api-evangelist/google-appsheet](https://github.com/api-evangelist/google-appsheet) (★1) — Google AppSheet — independent third-party profile of a public API surface, by API Evangelist. The Google AppSheet API enables programmatic access to AppSheet ap
-- [ards-project/ard-spec](https://github.com/ards-project/ard-spec) (★516 · Python) — Agentic Resource Discovery (ARD) specification
 - [beeper/cli](https://github.com/beeper/cli) (★70 · TypeScript) — One CLI for all your chats
-- [bergside/typeui](https://github.com/bergside/typeui) (★2295 · TypeScript) — Build better UI with AI
-- [bitjaru/styleseed](https://github.com/bitjaru/styleseed) (★1081 · JavaScript) — Open-source design-method engine for Claude Code, Codex & Cursor. 23 agent skills for fixed design judgment, multiple grammars, semantic palettes, reference com
-- [bitwarden/agent-access](https://github.com/bitwarden/agent-access) (★754 · Rust) — Agent Access is an open protocol, CLI tool, and SDK to provide agents with credentials without exposing their entire vault
-- [bytedance/deer-flow](https://github.com/bytedance/deer-flow) (★86117 · Python) — An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message ga
-- [caliber-ai-org/ai-setup](https://github.com/caliber-ai-org/ai-setup) (★1319 · TypeScript) — Continuously sync your AI setups with one command. Codebase tailor suited agent skills, MCPs and config files for Claude Code, Cursor, and Codex.
-- [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) (★86407 · JavaScript) — Open-source AI job search: scan job portals, evaluate listings into a structured A-H report with a global 1-5 score, tailor your CV, track applications — runs l
-- [careerhackeralex/visualize](https://github.com/careerhackeralex/visualize) (★285 · JavaScript) — Turn any idea into a beautiful HTML visualization — with one prompt. A Claude Code skill.
-- [castwide/solargraph](https://github.com/castwide/solargraph) (★2012 · Ruby) — A Ruby language server.
-- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) (★78817 · HTML) — 38 editorial diagram types for Claude Code, Codex, and Pi. Self-contained HTML + SVG. No shadows. No Mermaid slop.
-- [ccusage/ccusage](https://github.com/ccusage/ccusage) (★19729 · Rust) — npx ccusage
-- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) (★92116 · TypeScript) — Never stop coding. Free MIT AI gateway: one endpoint, 352 providers (150+ free), 1200+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Clau
-- [chenglou/pretext](https://github.com/chenglou/pretext) (★51139 · TypeScript) — Fast, accurate & comprehensive text measurement & layout
-- [chrysb/alphaclaw](https://github.com/chrysb/alphaclaw) (★1488 · JavaScript) — The ultimate setup harness for OpenClaw. Deploy in minutes. Stay running for months. No CLI required.
-- [cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox) (★8930 · TypeScript) — A self-hosted email client with an AI agent, running entirely on Cloudflare Workers
-- [cloudflare/oxlint-config](https://github.com/cloudflare/oxlint-config) (★369 · JavaScript) — Shared Oxlint rules for Cloudflare JavaScript and TypeScript projects
-- [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) (★71318 · TypeScript) — OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
 - [codexu/note-gen](https://github.com/codexu/note-gen) (★13093 · TypeScript) — Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.
 - [crynta/terax-ai](https://github.com/crynta/terax-ai) (★9503 · TypeScript) — Lightweight (7MB) Terminal-first AI-native dev workspace
-- [cso1z/Feishu-MCP](https://github.com/cso1z/Feishu-MCP) (★753 · TypeScript) — Feishu / Lark 飞书文档与任务管理工具，支持 MCP 服务器和 CLI + Skill 两种使用方式，可无缝集成 Cursor、Claude Code、Cline 等 AI 编码工具
-- [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) (★34775 · Python) — CLI tool for configuring and monitoring Claude Code
 - [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) (★122415 · Python) — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation i
-- [decolua/9router](https://github.com/decolua/9router) (★33130 · JavaScript) — Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% t
-- [deer-flow/llm-space](https://github.com/deer-flow/llm-space) (★2182 · TypeScript) — A desktop app to prototype agent ideas, inspect every harness step, replay failures, and evaluate performance, all in one place. Local-first, cloud-ready for ma
-- [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) (★2952 · Python) — AI-native video production toolkit for Claude Code
-- [earendil-works/pi](https://github.com/earendil-works/pi) (★125546 · TypeScript) — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
-- [egorfedorov/claude-context-optimizer](https://github.com/egorfedorov/claude-context-optimizer) (★144 · JavaScript) — Claude Code plugin that tracks token usage, identifies wasted context, and saves 30-50% on API costs. Heatmaps, ROI reports, budget alerts, efficiency scores, g
-- [ericlitman/open-pstack](https://github.com/ericlitman/open-pstack) (★607 · TypeScript) — pstack for Claude Code and Codex, tracking Cursor pstack upstream
-- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) (★13595 · Rust) — Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kot
-- [eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) (★5557 · Python) — Persistent memory for Claude Code and 6 other CLI agents, stored as plain markdown in your Obsidian vault. Stop re-explaining your projects, decisions and peopl
-- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) (★159100 · Rust) — A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Grok Build & Hermes Agent. Only official website: ccswitch.io
-- [farzaa/clicky](https://github.com/farzaa/clicky) (★8098 · Swift) — No upstream description.
-- [fastxyz/skill-optimizer](https://github.com/fastxyz/skill-optimizer) (★87 · TypeScript) — Benchmark, evaluate, and optimize skills to ensure reliable performance across all LLMs
-- [first-tree-ai/first-tree-legacy](https://github.com/first-tree-ai/first-tree-legacy) (★48 · TypeScript) — A Git-native knowledge layer for your team — and a set of tool suite that keeps it alive.
-- [gcampton/Agent-Pixels](https://github.com/gcampton/Agent-Pixels) (★154 · TypeScript) — Agent-Pixels is a paperclip plugin implementation of 'Pixel-Agents' the VSCode extension by Pablo De Lucca (7k Stars). The plugin features new "Security Cameras
-- [gitbrent/PptxGenJS](https://github.com/gitbrent/PptxGenJS) (★6440 · TypeScript) — Build PowerPoint presentations with JavaScript. Works with Node, React, web browsers, and more.
-- [github/awesome-copilot](https://github.com/github/awesome-copilot) (★41822 · JavaScript) — Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
+- [Dicklesworthstone/frankentui](https://github.com/Dicklesworthstone/frankentui) (★304 · Rust) — High-performance terminal UI kernel in Rust: diff-based rendering, inline mode, RAII cleanup, a large widget set, resizable pane workspaces, and web/WASM backen
 - [gomuks/gomuks](https://github.com/gomuks/gomuks) (★1740 · Go) — A Matrix client written in Go.
-- [grooverLab/fable](https://github.com/grooverLab/fable) (★19 · Python) — High-fidelity transcript memory for Claude Code — index every session, recall byte-identical, search, prune, compose. Local-first, stdlib-only, MCP.
-- [gsxdsm/awesome-paperclip](https://github.com/gsxdsm/awesome-paperclip) (★1017) — Collection of the best Paperclip plugins
-- [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) (★59351 · Python) — A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppa
-- [hex/claude-sessions](https://github.com/hex/claude-sessions) (★57 · Shell) — Session manager for Claude Code with automatic documentation and artifact tracking
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) (★95560 · TypeScript) — Write HTML. Render video. Built for agents.
-- [howardpen9/hermes-gbrain-bridge](https://github.com/howardpen9/hermes-gbrain-bridge) (★70 · TypeScript) — Convert Hermes / OpenClaw agent memory (JSONL sessions, MEMORY.md) to markdown for gBrain ingest
-- [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain) (★1559 · Python) — Self-evolving second brain with 33 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verification lifecycle where the worker never grades its
-- [imMamdouhaboammar/chatgpt-codex-plugin-autopilot](https://github.com/imMamdouhaboammar/chatgpt-codex-plugin-autopilot) (★199 · Python) — Self-hosting ChatGPT/Codex Plugin autopilot — copy-in, repo-owned. Converts agentic repos into validated, deterministically packaged Plugins.
-- [inboundemail/inbound](https://github.com/inboundemail/inbound) (★367 · TypeScript) — email infrastructure for agent and indie devs
-- [jaydubya818/AI-FDE-Agent](https://github.com/jaydubya818/AI-FDE-Agent) (★2 · Python) — Forward-deployed AI engineering platform that turns enterprise evidence into verified workflows, implementation plans, and measurable automation.
-- [jmckinley/claude-code-resources](https://github.com/jmckinley/claude-code-resources) (★176 · Shell) — Complete guide and automation for Claude Code
-- [jo-inc/camofox-browser](https://github.com/jo-inc/camofox-browser) (★12606 · JavaScript) — Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.
+- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) (★70734 · Python) — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
 - [jordanbaird/Ice](https://github.com/jordanbaird/Ice) (★30158 · Swift) — Powerful menu bar manager for macOS
-- [jordanrendric/claude-video-vision](https://github.com/jordanrendric/claude-video-vision) (★1557 · TypeScript) — Give Claude the ability to watch and understand videos — Claude Code plugin with frame extraction and multimodal audio analysis
-- [jorgenclaw/ai-privacy-hardening-guide](https://github.com/jorgenclaw/ai-privacy-hardening-guide) (★6) — Comprehensive guide to AI-assisted privacy hardening - OSINT audits, data broker removal, de-Googling, and ongoing maintenance
-- [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (★16426 · C++) — Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet conne
 - [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) (★5072 · Python) — The agent that turns websites into APIs!
-- [laravel/rust](https://github.com/laravel/rust) (★2359 · Rust) — Laravel Rust is a full-stack web framework for ambitious applications.
 - [larksuite/cli](https://github.com/larksuite/cli) (★18301 · Go) — The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base,
-- [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) (★18877 · TypeScript) — Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code
-- [livekit/agents](https://github.com/livekit/agents) (★15468 · Python) — A framework for building realtime voice AI agents 🤖🎙️📹
-- [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) (★47813 · Python) — A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.
-- [majiayu000/claude-skill-registry](https://github.com/majiayu000/claude-skill-registry) (★755 · Python) — The most comprehensive Claude Code skills registry | Web Search: https://majiayu000.github.io/claude-skill-registry-core/
-- [makenotion/notion-cookbook](https://github.com/makenotion/notion-cookbook) (★242 · TypeScript) — Hub for getting started with Notion, including documentation, customizable scripts, and quick-start guides.
 - [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) (★29082 · Swift) — Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.
-- [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) (★12926 · Rust) — Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows
-- [microsoft/Power-CAT-Copilot-Studio-Kit](https://github.com/microsoft/Power-CAT-Copilot-Studio-Kit) (★490 · TypeScript) — No upstream description.
-- [microsoft/powerplatform](https://github.com/microsoft/powerplatform) (★119) — The official repository for Power Platform tools and resources.
-- [microsoft/skills-for-copilot-studio](https://github.com/microsoft/skills-for-copilot-studio) (★503 · JavaScript) — A skill for AI-coding tools to build and edit Microsoft Copilot Studio agents as YAML — with schema validation, templates, and AI-powered skills. Suited for Cla
-- [mitchellh/vouch](https://github.com/mitchellh/vouch) (★5211 · Nushell) — A community trust management system based on explicit vouches to participate.
-- [mksglu/context-mode](https://github.com/mksglu/context-mode) (★34754 · JavaScript) — Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and   enforces routing across 17 platforms via
 - [mobile-shell/mosh](https://github.com/mobile-shell/mosh) (★14703 · C++) — Mobile Shell
-- [mokevnin/dev-quality-gates](https://github.com/mokevnin/dev-quality-gates) (★421 · Python) — An opinionated, curated list of tools for enforcing software development standards: one recommended tool per job, with limits.
-- [morluto/rea](https://github.com/morluto/rea) (★488868 · TypeScript) — Reverse engineer anything with agents, from app behavior down to native binaries.
 - [mvanhorn/agentcookie](https://github.com/mvanhorn/agentcookie) (★890 · Go) — Your agent runs on a Mac that isn't your daily driver. agentcookie keeps its sessions in sync with the Mac you actually browse on, continuously, encrypted over
 - [mvanhorn/cli-printing-press](https://github.com/mvanhorn/cli-printing-press) (★5077 · Go) — Every API has a secret identity. This finds it, absorbs every feature from every competing tool, then builds the GOAT CLI — designed for AI agents first, with S
-- [mvanhorn/paperclip-plugin-acp](https://github.com/mvanhorn/paperclip-plugin-acp) (★82 · TypeScript) — ACP (Agent Client Protocol) runtime plugin for Paperclip - run Claude Code, Codex, and Gemini CLI from any chat platform
-- [mvanhorn/paperclip-plugin-telegram](https://github.com/mvanhorn/paperclip-plugin-telegram) (★107 · TypeScript) — Bidirectional Telegram bot plugin for Paperclip - push notifications, bot commands, inline approve/reject buttons, reply routing
 - [mvanhorn/printing-press-library](https://github.com/mvanhorn/printing-press-library) (★2178 · Go) — Official library of CLIs generated by the CLI Printing Press. Endorsed, tested, and community-contributed.
-- [nailuoGG/anki-mcp-server](https://github.com/nailuoGG/anki-mcp-server) (★257 · TypeScript) — MCP server for Anki via AnkiConnect
-- [nalexn/ViewInspector](https://github.com/nalexn/ViewInspector) (★2644 · Swift) — Runtime introspection and unit testing of SwiftUI views
-- [nexu-io/open-design](https://github.com/nexu-io/open-design) (★110951 · TypeScript) — 🎨 Best DeepSeek Harness Design Plugin. The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes the design engine: pr
-- [nickallevato/paperclip-tickler](https://github.com/nickallevato/paperclip-tickler) (★20 · TypeScript) — Plica — cross-company Queue + Board HUD plugin for Paperclip
-- [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) (★56167 · Shell) — Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats including Markdown, Bases, JSON Canvas.
-- [one-ie/one](https://github.com/one-ie/one) (★135 · Astro) — Make Your Ideas Real. Build Apps, Websites and AI Agents with Plain English with Astro, React, Shadcn and Cloudflare
-- [onecli/onecli](https://github.com/onecli/onecli) (★3668 · TypeScript) — Open-source sandboxed agent harness for teams. Giving every employee a secured personal agent.
-- [onlook-dev/onlook](https://github.com/onlook-dev/onlook) (★28162 · TypeScript) — The Cursor for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your React App with AI
-- [open-slide/open-slide](https://github.com/open-slide/open-slide) (★9997 · TypeScript) — A slide framework built for agents.
 - [openclaw/clickclack](https://github.com/openclaw/clickclack) (★326 · Go) — ClickClackClaw - The chat app with claws.
 - [openclaw/gogcli](https://github.com/openclaw/gogcli) (★8633 · Go) — Google Workspace in your terminal.
-- [oraios/serena](https://github.com/oraios/serena) (★31951 · Python) — A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent
-- [overwirehq/claude-code-telegram](https://github.com/overwirehq/claude-code-telegram) (★2837 · Python) — A powerful Telegram bot that provides remote access to Claude Code, enabling developers to interact with their projects from anywhere with full AI assistance an
-- [paperclipai/paperclip](https://github.com/paperclipai/paperclip) (★119311 · TypeScript) — The open-source app everyone uses to manage agents at work
-- [paperclipai/pr-reviewer](https://github.com/paperclipai/pr-reviewer) (★16 · TypeScript) — pr triage ui
-- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) (★88852 · TypeScript) — No upstream description.
-- [pulumi/pulumi](https://github.com/pulumi/pulumi) (★25982 · Go) — Pulumi - Infrastructure as Code in any programming language 🚀
 - [qarmin/czkawka](https://github.com/qarmin/czkawka) (★35770 · Fluent) — Multi functional app to find duplicates, empty folders, similar images etc.
-- [raullenchai/Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) (★4224 · Python) — The fastest local AI engine for Apple Silicon. 4.2x faster than Ollama, 0.08s cached TTFT, 100% tool calling. 17 tool parsers, prompt cache, reasoning separatio
-- [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) (★10032 · Python) — Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/au
-- [remotion-dev/remotion](https://github.com/remotion-dev/remotion) (★77531 · TypeScript) — 🎥      Make videos programmatically with React
-- [renezander030/agentic-task-system](https://github.com/renezander030/agentic-task-system) (★19 · JavaScript) — CLI + MCP for agent context: a task layer over TickTick, Notion, GitHub, Obsidian & more (RRF retrieval, provenance, reviewed writes, undo) plus a knowledge-gra
 - [renezander030/capcut-cli](https://github.com/renezander030/capcut-cli) (★1292 · JavaScript) — Independent, unofficial CLI to edit CapCut and JianYing (剪映) projects — subtitles, timing, speed, volume, templates, cut long-form to shorts. No API needed, rea
-- [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) (★59997 · Go) — Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini 3.1 Pro,
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk) (★88737 · Rust) — CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
 - [sahib/rmlint](https://github.com/sahib/rmlint) (★2489 · C) — Extremely fast tool to remove duplicates and other lint from your filesystem
 - [shurlinet/shurli](https://github.com/shurlinet/shurli) (★8 · Go) — Sovereign P2P networking tool. Post-quantum encrypted connections, identity, file transfer, and relay infrastructure. No cloud, no accounts, no trust assumption
 - [soxoj/maigret](https://github.com/soxoj/maigret) (★41565 · Python) — 🕵️‍♂️ Collect a dossier on a person by username from 3000+ sites
 - [steipete/summarize](https://github.com/steipete/summarize) (★6898 · TypeScript) — Point at any URL/YouTube/Podcast or file. Get the gist. CLI and Chrome Extension.
-- [tailcallhq/forgecode](https://github.com/tailcallhq/forgecode) (★7641 · Rust) — AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models
-- [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) (★3627 · Python) — Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool
 - [thaw-app/Thaw](https://github.com/thaw-app/Thaw) (★13025 · Swift) — The open source menu bar manager
-- [tmux/tmux](https://github.com/tmux/tmux) (★50782 · C) — tmux source code
-- [tobi/qmd](https://github.com/tobi/qmd) (★31832 · TypeScript) — mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local
+- [tmux/tmux](https://github.com/tmux/tmux) (★50782 · C) — Split a terminal into panes and reconnect to sessions later.
 - [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) (★82262 · TypeScript) — There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privac
+- [vercel-labs/wterm](https://github.com/vercel-labs/wterm) (★3701 · TypeScript) — A terminal emulator for the web
+- [warpdotdev/warp](https://github.com/warpdotdev/warp) (★66214 · Rust) — Warp is an agentic development environment, born out of the terminal.
+- [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) (★212749 · Python) — A feature-rich command-line audio/video downloader
+- [zbezj/HEU_KMS_Activator](https://github.com/zbezj/HEU_KMS_Activator) (★44734) — No upstream description.
+
+## Editors & Language Tools
+
+- [castwide/solargraph](https://github.com/castwide/solargraph) (★2012 · Ruby) — Ruby language server for autocomplete and code navigation.
+- [cloudflare/oxlint-config](https://github.com/cloudflare/oxlint-config) (★369 · JavaScript) — Shared Oxlint rules for Cloudflare JavaScript and TypeScript projects
+- [oraios/serena](https://github.com/oraios/serena) (★31951 · Python) — A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent
+
+## Git & GitHub
+
+- [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) (★10196 · TypeScript) — No upstream description.
+- [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) (★12926 · Rust) — Create and switch Git worktrees for parallel coding tasks.
+- [paperclipai/pr-reviewer](https://github.com/paperclipai/pr-reviewer) (★16 · TypeScript) — pr triage ui
+- [vercel-labs/github-tools](https://github.com/vercel-labs/github-tools) (★146 · TypeScript) — GitHub tools and agents for the Vercel AI SDK, wrap GitHub's API as AI SDK tools ready to plug into any agent
+
+## Build, Test & Debug
+
+- [anomalyco/sst](https://github.com/anomalyco/sst) (★26484 · TypeScript) — Build full-stack apps on your own infrastructure.
+- [anomalyco/strobe](https://github.com/anomalyco/strobe) (★186 · Rust) — Profile web pages, Electron apps, and Bun or Node processes.
+- [mokevnin/dev-quality-gates](https://github.com/mokevnin/dev-quality-gates) (★421 · Python) — An opinionated, curated list of tools for enforcing software development standards: one recommended tool per job, with limits.
+- [nalexn/ViewInspector](https://github.com/nalexn/ViewInspector) (★2644 · Swift) — Runtime introspection and unit testing of SwiftUI views
+- [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) (★18117 · Python) — The open-source agent for CI/CD reliability.
+- [vercel/vercel](https://github.com/vercel/vercel) (★16720 · TypeScript) — Develop. Preview. Ship.
+
+## Libraries & SDKs
+
+- [0x676e67/wreq](https://github.com/0x676e67/wreq) (★1140 · Rust) — An ergonomic, privacy-aware Rust HTTP Client
+- [Agent-Card/ai-catalog](https://github.com/Agent-Card/ai-catalog) (★253 · Python) — Working repository for common AI Card standard
+- [anomalyco/opentui](https://github.com/anomalyco/opentui) (★13997 · TypeScript) — Build terminal interfaces as part of an app.
+- [anomalyco/rune](https://github.com/anomalyco/rune) (★9442 · Rust) — Rune: Native UI framework
+- [api-evangelist/google-appsheet](https://github.com/api-evangelist/google-appsheet) (★1) — Google AppSheet — independent third-party profile of a public API surface, by API Evangelist. The Google AppSheet API enables programmatic access to AppSheet ap
+- [ards-project/ard-spec](https://github.com/ards-project/ard-spec) (★516 · Python) — Agentic Resource Discovery (ARD) specification
+- [bitwarden/agent-access](https://github.com/bitwarden/agent-access) (★754 · Rust) — Agent Access is an open protocol, CLI tool, and SDK to provide agents with credentials without exposing their entire vault
+- [chenglou/pretext](https://github.com/chenglou/pretext) (★51139 · TypeScript) — Fast, accurate & comprehensive text measurement & layout
+- [CloakHQ/CloakBrowser](https://github.com/CloakHQ/CloakBrowser) (★35392 · Python) — Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 30/30 tests passed.
+- [cso1z/Feishu-MCP](https://github.com/cso1z/Feishu-MCP) (★753 · TypeScript) — Feishu / Lark 飞书文档与任务管理工具，支持 MCP 服务器和 CLI + Skill 两种使用方式，可无缝集成 Cursor、Claude Code、Cline 等 AI 编码工具
+- [EveryInc/proof-sdk](https://github.com/EveryInc/proof-sdk) (★1128 · TypeScript) — Proof SDK: open-source collaborative editor, provenance model, and agent HTTP bridge
+- [gitbrent/PptxGenJS](https://github.com/gitbrent/PptxGenJS) (★6440 · TypeScript) — Build PowerPoint presentations with JavaScript. Works with Node, React, web browsers, and more.
+- [inboundemail/inbound](https://github.com/inboundemail/inbound) (★367 · TypeScript) — email infrastructure for agent and indie devs
+- [jo-inc/camofox-browser](https://github.com/jo-inc/camofox-browser) (★12606 · JavaScript) — Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.
+- [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) (★16426 · C++) — Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet conne
+- [laravel/rust](https://github.com/laravel/rust) (★2359 · Rust) — Laravel Rust is a full-stack web framework for ambitious applications.
+- [livekit/agents](https://github.com/livekit/agents) (★15468 · Python) — A framework for building realtime voice AI agents 🤖🎙️📹
+- [makenotion/notion-cookbook](https://github.com/makenotion/notion-cookbook) (★242 · TypeScript) — Hub for getting started with Notion, including documentation, customizable scripts, and quick-start guides.
+- [microsoft/Power-CAT-Copilot-Studio-Kit](https://github.com/microsoft/Power-CAT-Copilot-Studio-Kit) (★490 · TypeScript) — No upstream description.
+- [microsoft/powerplatform](https://github.com/microsoft/powerplatform) (★119) — The official repository for Power Platform tools and resources.
+- [mitchellh/vouch](https://github.com/mitchellh/vouch) (★5211 · Nushell) — A community trust management system based on explicit vouches to participate.
+- [nailuoGG/anki-mcp-server](https://github.com/nailuoGG/anki-mcp-server) (★257 · TypeScript) — MCP server for Anki via AnkiConnect
+- [one-ie/one](https://github.com/one-ie/one) (★135 · Astro) — Make Your Ideas Real. Build Apps, Websites and AI Agents with Plain English with Astro, React, Shadcn and Cloudflare
+- [OneUptime/oneuptime](https://github.com/OneUptime/oneuptime) (★7873 · TypeScript) — Complete open-source monitoring and observability platform.
+- [open-slide/open-slide](https://github.com/open-slide/open-slide) (★9997 · TypeScript) — A slide framework built for agents.
+- [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) (★28872 · Python) — 🚀 The fast, Pythonic way to build MCP servers and clients.
+- [PrefectHQ/fastmcp-ts](https://github.com/PrefectHQ/fastmcp-ts) (★100 · TypeScript) — The official FastMCP TypeScript library for building MCP servers, clients, and apps 🏎️ 🏎️ 🏎️
+- [pulumi/pulumi](https://github.com/pulumi/pulumi) (★25982 · Go) — Pulumi - Infrastructure as Code in any programming language 🚀
+- [remotion-dev/remotion](https://github.com/remotion-dev/remotion) (★77531 · TypeScript) — 🎥      Make videos programmatically with React
+- [Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server](https://github.com/Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server) (★407 · Python) — Kindly Web Search MCP Server: Web search + robust content retrieval for AI coding tools (Claude Code, Codex, Cursor, GitHub Copilot, Gemini, etc.) and AI agents
+- [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) (★3627 · Python) — Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool
 - [toeverything/blocksuite](https://github.com/toeverything/blocksuite) (★6116 · TypeScript) — 🧩 Content editing tech stack for the web - BlockSuite is a toolkit for building editors and collaborative applications.
 - [udecode/plate](https://github.com/udecode/plate) (★16731 · TypeScript) — Rich-text editor with AI and shadcn/ui
-- [upstash/context7](https://github.com/upstash/context7) (★65854 · TypeScript) — Context7 Platform -- Up-to-date code documentation for LLMs and AI code editors
-- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) (★55401 · Rust) — Browser automation CLI for AI agents
-- [vercel-labs/github-tools](https://github.com/vercel-labs/github-tools) (★146 · TypeScript) — GitHub tools and agents for the Vercel AI SDK, wrap GitHub's API as AI SDK tools ready to plug into any agent
+- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) (★55401 · Rust) — Navigate, inspect, and interact with web pages from the CLI.
 - [vercel-labs/phase](https://github.com/vercel-labs/phase) (★110 · TypeScript) — Lifecycle-aware UI performance layer for the web
 - [vercel-labs/vgpu](https://github.com/vercel-labs/vgpu) (★2828 · TypeScript) — Modular cross-runtime WebGPU library for shaders, 3D scenes, GPU tensors, neural networks, and math viz
-- [vercel-labs/wterm](https://github.com/vercel-labs/wterm) (★3701 · TypeScript) — A terminal emulator for the web
-- [vercel/vercel](https://github.com/vercel/vercel) (★16720 · TypeScript) — Develop. Preview. Ship.
-- [vincentkoc/tokenjuice](https://github.com/vincentkoc/tokenjuice) (★556 · TypeScript) — 🧃 Token weight loss. Lean output compaction for terminal-heavy agent workflows. Works as a native CLI tool or as an extension to popular coding and agent framew
-- [warpdotdev/warp](https://github.com/warpdotdev/warp) (★66214 · Rust) — Warp is an agentic development environment, born out of the terminal.
+
+## Coding Agents & Harnesses
+
+- [bytedance/deer-flow](https://github.com/bytedance/deer-flow) (★86117 · Python) — An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message ga
+- [chrysb/alphaclaw](https://github.com/chrysb/alphaclaw) (★1488 · JavaScript) — The ultimate setup harness for OpenClaw. Deploy in minutes. Stay running for months. No CLI required.
+- [cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox) (★8930 · TypeScript) — A self-hosted email client with an AI agent, running entirely on Cloudflare Workers
+- [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) (★71318 · TypeScript) — OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
+- [deer-flow/llm-space](https://github.com/deer-flow/llm-space) (★2182 · TypeScript) — A desktop app to prototype agent ideas, inspect every harness step, replay failures, and evaluate performance, all in one place. Local-first, cloud-ready for ma
+- [earendil-works/pi](https://github.com/earendil-works/pi) (★125546 · TypeScript) — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+- [farzaa/clicky](https://github.com/farzaa/clicky) (★8098 · Swift) — No upstream description.
+- [jaydubya818/AI-FDE-Agent](https://github.com/jaydubya818/AI-FDE-Agent) (★2 · Python) — Forward-deployed AI engineering platform that turns enterprise evidence into verified workflows, implementation plans, and measurable automation.
+- [nexu-io/open-design](https://github.com/nexu-io/open-design) (★110951 · TypeScript) — 🎨 Best DeepSeek Harness Design Plugin. The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes the design engine: pr
+- [onecli/onecli](https://github.com/onecli/onecli) (★3668 · TypeScript) — Open-source sandboxed agent harness for teams. Giving every employee a secured personal agent.
+- [onlook-dev/onlook](https://github.com/onlook-dev/onlook) (★28162 · TypeScript) — The Cursor for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your React App with AI
+- [overwirehq/claude-code-telegram](https://github.com/overwirehq/claude-code-telegram) (★2837 · Python) — A powerful Telegram bot that provides remote access to Claude Code, enabling developers to interact with their projects from anywhere with full AI assistance an
+- [paperclipai/paperclip](https://github.com/paperclipai/paperclip) (★119311 · TypeScript) — The open-source app everyone uses to manage agents at work
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) (★88852 · TypeScript) — No upstream description.
+- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) (★31109 · TypeScript) — An open-source AI coding agent that lives in your terminal.
+- [RAIT-09/obsidian-agent-client](https://github.com/RAIT-09/obsidian-agent-client) (★2494 · TypeScript) — Bring AI agents into Obsidian via Agent Client Protocol (ACP), such as Claude Code, Codex and Gemini CLI.
+- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) (★188274 · Python) — AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.
+- [tailcallhq/forgecode](https://github.com/tailcallhq/forgecode) (★7641 · Rust) — AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models
 - [wotai-dev/woterclip](https://github.com/wotai-dev/woterclip) (★59) — GitHub Issues-backed agent orchestration for Claude Code – a single Claude wears persona hats (Orchestrator, CEO, workers) routed by issue labels, driven by a h
-- [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) (★145014) — FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qode
-- [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) (★212749 · Python) — A feature-rich command-line audio/video downloader
+
+## Agent Context & Routing
+
+- [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) (★16751 · Rust) — Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors
+- [ccusage/ccusage](https://github.com/ccusage/ccusage) (★19729 · Rust) — npx ccusage
+- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) (★92116 · TypeScript) — Never stop coding. Free MIT AI gateway: one endpoint, 352 providers (150+ free), 1200+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Clau
+- [decolua/9router](https://github.com/decolua/9router) (★33130 · JavaScript) — Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% t
+- [Dicklesworthstone/coding_agent_session_search](https://github.com/Dicklesworthstone/coding_agent_session_search) (★1316 · Rust) — Unified TUI and CLI to index and search your local coding agent session history across 11+ providers (Codex, Claude, Gemini, Cursor, Aider, etc.)
+- [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) (★95400 · TypeScript) — Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude C
+- [egorfedorov/claude-context-optimizer](https://github.com/egorfedorov/claude-context-optimizer) (★144 · JavaScript) — Claude Code plugin that tracks token usage, identifies wasted context, and saves 30-50% on API costs. Heatmaps, ROI reports, budget alerts, efficiency scores, g
+- [eugeniughelbur/obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) (★5557 · Python) — Persistent memory for Claude Code and 6 other CLI agents, stored as plain markdown in your Obsidian vault. Stop re-explaining your projects, decisions and peopl
+- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) (★159100 · Rust) — A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, OpenClaw, Grok Build & Hermes Agent. Only official website: ccswitch.io
+- [first-tree-ai/first-tree-legacy](https://github.com/first-tree-ai/first-tree-legacy) (★48 · TypeScript) — A Git-native knowledge layer for your team — and a set of tool suite that keeps it alive.
+- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) (★156809 · Python) — Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini
+- [grooverLab/fable](https://github.com/grooverLab/fable) (★19 · Python) — High-fidelity transcript memory for Claude Code — index every session, recall byte-identical, search, prune, compose. Local-first, stdlib-only, MCP.
+- [hex/claude-sessions](https://github.com/hex/claude-sessions) (★57 · Shell) — Session manager for Claude Code with automatic documentation and artifact tracking
+- [howardpen9/hermes-gbrain-bridge](https://github.com/howardpen9/hermes-gbrain-bridge) (★70 · TypeScript) — Convert Hermes / OpenClaw agent memory (JSONL sessions, MEMORY.md) to markdown for gBrain ingest
+- [huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain) (★1559 · Python) — Self-evolving second brain with 33 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verification lifecycle where the worker never grades its
+- [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) (★18877 · TypeScript) — Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code
+- [mksglu/context-mode](https://github.com/mksglu/context-mode) (★34754 · JavaScript) — Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and   enforces routing across 17 platforms via
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) (★117059 · Python) — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+- [raullenchai/Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) (★4224 · Python) — The fastest local AI engine for Apple Silicon. 4.2x faster than Ollama, 0.08s cached TTFT, 100% tool calling. 17 tool parsers, prompt cache, reasoning separatio
+- [renezander030/agentic-task-system](https://github.com/renezander030/agentic-task-system) (★19 · JavaScript) — CLI + MCP for agent context: a task layer over TickTick, Notion, GitHub, Obsidian & more (RRF retrieval, provenance, reviewed writes, undo) plus a knowledge-gra
+- [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) (★59997 · Go) — Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini 3.1 Pro,
+- [SaladDay/cc-switch-cli](https://github.com/SaladDay/cc-switch-cli) (★5665 · Rust) — ⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.
+- [tobi/qmd](https://github.com/tobi/qmd) (★31832 · TypeScript) — mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local
+- [upstash/context7](https://github.com/upstash/context7) (★65854 · TypeScript) — Context7 Platform -- Up-to-date code documentation for LLMs and AI code editors
+- [vincentkoc/tokenjuice](https://github.com/vincentkoc/tokenjuice) (★556 · TypeScript) — 🧃 Token weight loss. Lean output compaction for terminal-heavy agent workflows. Works as a native CLI tool or as an extension to popular coding and agent framew
+- [Wei-Shaw/claude-relay-service](https://github.com/Wei-Shaw/claude-relay-service) (★12853 · JavaScript) — CRS-自建Claude Code镜像，一站式开源中转服务，让 Claude、OpenAI、Gemini、Droid 订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。
 - [yvgude/lean-ctx](https://github.com/yvgude/lean-ctx) (★3973 · Rust) — LeanCTX — Context Intelligence for AI systems.
-- [zbezj/HEU_KMS_Activator](https://github.com/zbezj/HEU_KMS_Activator) (★44734) — No upstream description.
+
+## Skills, Plugins & Guides
+
+- [ai-for-developers/awesome-ai-coding-tools](https://github.com/ai-for-developers/awesome-ai-coding-tools) (★2337) — A curated list of AI-powered coding tools
+- [andyrewlee/awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) (★2539) — List of agent orchestrators
+- [AnthonyDavidAdams/zero-employee-company-book](https://github.com/AnthonyDavidAdams/zero-employee-company-book) (★765) — Headcount Zero: How to Build an AI-Run Company with Paperclip
+- [AvdLee/SwiftUI-Agent-Skill](https://github.com/AvdLee/SwiftUI-Agent-Skill) (★3954 · Python) — Add expert SwiftUI Best Practices guidance to your AI coding tool (Agent Skills open format).
+- [bergside/typeui](https://github.com/bergside/typeui) (★2295 · TypeScript) — Build better UI with AI
+- [bitjaru/styleseed](https://github.com/bitjaru/styleseed) (★1081 · JavaScript) — Open-source design-method engine for Claude Code, Codex & Cursor. 23 agent skills for fixed design judgment, multiple grammars, semantic palettes, reference com
+- [caliber-ai-org/ai-setup](https://github.com/caliber-ai-org/ai-setup) (★1319 · TypeScript) — Continuously sync your AI setups with one command. Codebase tailor suited agent skills, MCPs and config files for Claude Code, Cursor, and Codex.
+- [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) (★86407 · JavaScript) — Open-source AI job search: scan job portals, evaluate listings into a structured A-H report with a global 1-5 score, tailor your CV, track applications — runs l
+- [careerhackeralex/visualize](https://github.com/careerhackeralex/visualize) (★285 · JavaScript) — Turn any idea into a beautiful HTML visualization — with one prompt. A Claude Code skill.
+- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) (★78817 · HTML) — 38 editorial diagram types for Claude Code, Codex, and Pi. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+- [Dan-Cleary/fdestack](https://github.com/Dan-Cleary/fdestack) (★55 · Shell) — Claude Code skill pack for forward-deployed engineers — customer context, discovery, scope, value framing, POC, integration. Git-backed, no service deps.
+- [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) (★34775 · Python) — CLI tool for configuring and monitoring Claude Code
+- [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) (★2952 · Python) — AI-native video production toolkit for Claude Code
+- [ericlitman/open-pstack](https://github.com/ericlitman/open-pstack) (★607 · TypeScript) — pstack for Claude Code and Codex, tracking Cursor pstack upstream
+- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) (★13595 · Rust) — Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kot
+- [fastxyz/skill-optimizer](https://github.com/fastxyz/skill-optimizer) (★87 · TypeScript) — Benchmark, evaluate, and optimize skills to ensure reliable performance across all LLMs
+- [gcampton/Agent-Pixels](https://github.com/gcampton/Agent-Pixels) (★154 · TypeScript) — Agent-Pixels is a paperclip plugin implementation of 'Pixel-Agents' the VSCode extension by Pablo De Lucca (7k Stars). The plugin features new "Security Cameras
+- [Git-on-my-level/self-improving-agent-ecosystem](https://github.com/Git-on-my-level/self-improving-agent-ecosystem) (★64 · Python) — Reference architecture, contracts, skills, and fixtures for safe evaluator-driven self-improving ecosystems.
+- [github/awesome-copilot](https://github.com/github/awesome-copilot) (★41822 · JavaScript) — Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
+- [gsxdsm/awesome-paperclip](https://github.com/gsxdsm/awesome-paperclip) (★1017) — Collection of the best Paperclip plugins
+- [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) (★59351 · Python) — A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppa
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) (★95560 · TypeScript) — Write HTML. Render video. Built for agents.
+- [imMamdouhaboammar/chatgpt-codex-plugin-autopilot](https://github.com/imMamdouhaboammar/chatgpt-codex-plugin-autopilot) (★199 · Python) — Self-hosting ChatGPT/Codex Plugin autopilot — copy-in, repo-owned. Converts agentic repos into validated, deterministically packaged Plugins.
+- [jmckinley/claude-code-resources](https://github.com/jmckinley/claude-code-resources) (★176 · Shell) — Complete guide and automation for Claude Code
+- [jordanrendric/claude-video-vision](https://github.com/jordanrendric/claude-video-vision) (★1557 · TypeScript) — Give Claude the ability to watch and understand videos — Claude Code plugin with frame extraction and multimodal audio analysis
+- [jorgenclaw/ai-privacy-hardening-guide](https://github.com/jorgenclaw/ai-privacy-hardening-guide) (★6) — Comprehensive guide to AI-assisted privacy hardening - OSINT audits, data broker removal, de-Googling, and ongoing maintenance
+- [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) (★47813 · Python) — A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate value.
+- [majiayu000/claude-skill-registry](https://github.com/majiayu000/claude-skill-registry) (★755 · Python) — The most comprehensive Claude Code skills registry | Web Search: https://majiayu000.github.io/claude-skill-registry-core/
+- [Manavarya09/design-extract](https://github.com/Manavarya09/design-extract) (★5270 · HTML) — Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-plat
+- [microsoft/skills-for-copilot-studio](https://github.com/microsoft/skills-for-copilot-studio) (★503 · JavaScript) — A skill for AI-coding tools to build and edit Microsoft Copilot Studio agents as YAML — with schema validation, templates, and AI-powered skills. Suited for Cla
+- [morluto/rea](https://github.com/morluto/rea) (★488868 · TypeScript) — Reverse engineer anything with agents, from app behavior down to native binaries.
+- [mvanhorn/paperclip-plugin-acp](https://github.com/mvanhorn/paperclip-plugin-acp) (★82 · TypeScript) — ACP (Agent Client Protocol) runtime plugin for Paperclip - run Claude Code, Codex, and Gemini CLI from any chat platform
+- [mvanhorn/paperclip-plugin-telegram](https://github.com/mvanhorn/paperclip-plugin-telegram) (★107 · TypeScript) — Bidirectional Telegram bot plugin for Paperclip - push notifications, bot commands, inline approve/reject buttons, reply routing
+- [nickallevato/paperclip-tickler](https://github.com/nickallevato/paperclip-tickler) (★20 · TypeScript) — Plica — cross-company Queue + Board HUD plugin for Paperclip
+- [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) (★56167 · Shell) — Agent skills for Obsidian. Teach your agent to use Obsidian CLI and open formats including Markdown, Bases, JSON Canvas.
+- [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) (★85435 · Python) — World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI c
+- [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) (★28355 · Shell) — Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn r
+- [RealZST/HarnessKit](https://github.com/RealZST/HarnessKit) (★509 · Rust) — More than a skill manager — manage skills, MCP servers, plugins, hooks, CLIs, configs, memory & rules across every AI coding agent. 🌟 Star if you like it!
+- [rehan-remade/universal-modder](https://github.com/rehan-remade/universal-modder) (★10032 · Python) — Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/au
+- [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) (★37771) — A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
+- [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) (★145014) — FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qode
+- [Yesterday-AI/paperclip-plugin-company-wizard](https://github.com/Yesterday-AI/paperclip-plugin-company-wizard) (★201 · TypeScript) — Bootstrap AI agent companies from modular templates.
